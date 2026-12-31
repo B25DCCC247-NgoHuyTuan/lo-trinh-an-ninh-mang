@@ -1,0 +1,19 @@
+# Không đẩy khóa, dữ liệu bắt gói và máy ảo lên GitHub
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+*.ovpn
+*.pcap
+*.pcapng
+*.dmp
+*.raw
+*.mem
+*.vdi
+*.vmdk
+*.ova
+*.iso
+__pycache__/
+.venv/
+node_modules/
