@@ -38,6 +38,12 @@ Dò hash là băm thử từng từ trong danh sách rồi so sánh. Hàm băm c
 5. Ghi số lần thử mỗi giây (c/s) của hai loại và thời gian tìm ra.
 6. Viết 2 câu: kết quả này nói gì về cách lưu mật khẩu trong app của bạn?
 
+<details><summary>Tạo file hash cho John</summary>
+
+`htpasswd -bnBC 10 "" sunshine1` in ra chuỗi có dấu `:` ở đầu (vì tên người dùng để trống). Bỏ dấu `:` đó đi, chỉ giữ phần `$2y$...` vào file bcrypt, nếu không John báo sai định dạng.
+
+</details>
+
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 
 <details><summary>Nhờ AI hỏi bài (dùng sau khi đã học, dán nguyên câu này)</summary>

@@ -20,15 +20,9 @@ Giai đoạn 3 · Tuần 23: Cross-site scripting (XSS) · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+DOM XSS nằm trong JavaScript phía client, không qua server. Dữ liệu đi từ một nguồn (source, ví dụ `location.hash`) tới một chỗ nguy hiểm (sink, ví dụ `innerHTML`).
 
 ### Việc phải làm
 

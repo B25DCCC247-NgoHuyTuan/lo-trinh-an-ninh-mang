@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh B · Tuần 41: Lỗ hổng web dưới góc nhìn pentes
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Chấm điểm bằng CVSS 4.0 và viết tác động sao cho developer đọc là sửa được, không cần hỏi lại.
 
 ### Việc phải làm
 

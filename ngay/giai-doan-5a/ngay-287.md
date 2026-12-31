@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** `transaction` chậm, thay bằng gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  `transaction` chậm vì phải gom sự kiện; thay bằng `stats` (hoặc `tstats`) gom theo trường định danh, nhanh hơn nhiều trên dữ liệu lớn.
+
+  </details>
+
 - [ ] **Câu 2.** Làm sao phát hiện beaconing khi có độ trễ ngẫu nhiên?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Khi có độ trễ ngẫu nhiên (jitter), đừng tìm chu kỳ cố định; tìm theo thống kê: cùng cặp nguồn-đích kết nối nhiều lần, khoảng cách thời gian tập trung quanh một giá trị, kích thước gói giống nhau.
+
+  </details>
+
 - [ ] **Câu 3.** Bắt đầu điều tra từ đâu khi chỉ có một IP?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Bắt đầu bằng xem IP đó đã làm gì: nó xuất hiện ở những log nào, nói chuyện với máy nào, vào lúc nào; rồi mở rộng dần ra.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

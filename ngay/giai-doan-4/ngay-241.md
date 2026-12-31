@@ -20,15 +20,9 @@ Giai đoạn 4 · Tuần 35: Giám sát Windows và mã độc · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Sau khi vào, kẻ tấn công thu thập thông tin, lập kênh C2, và duy trì. Biết 5 vị trí duy trì phổ biến trên Windows (Run key, scheduled task, service, WMI, startup folder).
 
 ### Việc phải làm
 

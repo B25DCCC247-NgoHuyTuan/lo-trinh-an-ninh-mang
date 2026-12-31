@@ -21,9 +21,9 @@ Giai đoạn 4 · Tuần 35: Giám sát Windows và mã độc · buổi thực 
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Thu được log tốt là nửa công việc phòng thủ. Cài Sysmon với cấu hình cộng đồng, tạo vài hành vi thử, rồi lập bảng hành vi ứng với sự kiện sinh ra.
 
 ### Việc phải làm
 
@@ -31,8 +31,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **An toàn trước:** chỉ mở mẫu trong máy ảo đã cô lập. Tắt thư mục chia sẻ, clipboard chung và kéo thả; mạng để Host-only hoặc Internal; tạo snapshot trước, khôi phục sau. Không đưa mẫu lên GitHub.
-2. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
+1. Cài Sysmon với một cấu hình cộng đồng (ví dụ của SwiftOnSecurity) trên máy ảo Windows.
+2. Tạo 8 hành vi thử (chạy chương trình, nối mạng, tạo file, sửa Run key...).
+3. Với mỗi hành vi, tìm sự kiện Sysmon tương ứng.
+4. Lập bảng 8 dòng: hành vi và Event ID.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

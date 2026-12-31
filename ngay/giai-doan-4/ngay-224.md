@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Dấu hiệu của DNS tunneling?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  DNS tunneling: nhiều truy vấn DNS tới một tên miền lạ, tên miền con dài và ngẫu nhiên (dữ liệu giấu trong đó), lượng truy vấn cao bất thường.
+
+  </details>
+
 - [ ] **Câu 2.** Beaconing trông thế nào trong lưu lượng?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Beaconing: kết nối ra ngoài đều đặn theo chu kỳ (cứ vài giây/phút một lần), kích thước gói giống nhau; đây là dấu hiệu máy đã nhiễm gọi về máy chủ điều khiển.
+
+  </details>
+
 - [ ] **Câu 3.** Lưu lượng TLS mã hóa vẫn cho biết những gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Lưu lượng TLS mã hóa vẫn cho biết: IP đích, tên miền trong SNI (nếu chưa dùng ECH), thời điểm, lượng và nhịp dữ liệu, và chứng chỉ. Không thấy nội dung.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

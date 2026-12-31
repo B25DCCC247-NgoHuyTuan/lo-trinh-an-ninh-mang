@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Trinh sát thụ động khác chủ động về rủi ro pháp lý ở đâu?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Trinh sát thụ động chỉ dùng thông tin công khai, không chạm vào hệ thống mục tiêu nên rủi ro pháp lý rất thấp. Trinh sát chủ động gửi gói tới mục tiêu, để lại dấu vết và cần có phép trước.
+
+  </details>
+
 - [ ] **Câu 2.** Không có văn bản cho phép thì làm gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Không có văn bản cho phép thì KHÔNG làm gì chạm vào mục tiêu. Chỉ luyện trên lab của bạn hoặc nền tảng cho phép. Không có phép bằng văn bản nghĩa là không được thử.
+
+  </details>
+
 - [ ] **Câu 3.** Phạm vi thiếu một IP, bạn có được quét không?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Không. Chỉ quét đúng những gì ghi trong phạm vi. Một IP không nằm trong phạm vi thì không được quét, dù nó nằm ngay cạnh.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

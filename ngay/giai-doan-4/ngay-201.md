@@ -21,15 +21,9 @@ Giai đoạn 4 · Tuần 29: Công cụ lõi: EDR, SIEM, SOAR · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Tự cài Splunk bản miễn phí, nạp log thật của bạn và hiểu khái niệm trường (field). Tự dựng mới thấm cách dữ liệu được tách trường và phân tích.
 
 ### Việc phải làm
 
@@ -37,7 +31,9 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
+1. Cài Splunk Enterprise (bản dùng thử miễn phí) trong máy ảo.
+2. Nạp access log và auth log của bạn vào, đặt đúng sourcetype.
+3. Viết truy vấn tìm 10 IP truy cập nhiều nhất bằng SPL (`stats count by ...`).
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

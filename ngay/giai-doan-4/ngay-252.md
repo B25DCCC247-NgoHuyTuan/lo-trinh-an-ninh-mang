@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** IOC hết hạn nhanh hay chậm? Vì sao?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  IOC kiểu hash, IP, domain hết hạn NHANH: kẻ tấn công đổi hạ tầng và biên dịch lại mã rất dễ. IOC kiểu hành vi/TTP bền hơn nhiều.
+
+  </details>
+
 - [ ] **Câu 2.** Vì sao không tải tài liệu công ty lên VirusTotal?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì file tải lên VirusTotal có thể được chia sẻ cho bên khác; tài liệu nội bộ chứa dữ liệu nhạy cảm sẽ lộ. Dùng môi trường riêng cho dữ liệu nội bộ.
+
+  </details>
+
 - [ ] **Câu 3.** Điểm 3/70 trên VirusTotal kết luận được gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  3/70 nghĩa là 3 bộ quét cho là độc. Chưa kết luận chắc: có thể là dương tính giả, cũng có thể là mẫu mới ít bộ nhận ra. Phải xem 3 bộ đó nói gì và kiểm chứng thêm, không bỏ qua cũng không hoảng.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

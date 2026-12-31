@@ -44,6 +44,12 @@ Xem giá trị thật đang dùng: `sudo sshd -T | grep -i passwordauthenticatio
 
 </details>
 
+<details><summary>Trên Ubuntu 24.04 SSH chạy qua socket</summary>
+
+Bản 24.04 bật SSH theo kiểu socket (`ssh.socket`). `sudo systemctl restart ssh` vẫn áp dụng cấu hình mới. Kiểm chứng bằng `sudo sshd -T`, đừng chỉ nhìn `systemctl status`.
+
+</details>
+
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 
 <details><summary>Nhờ AI hỏi bài (dùng sau khi đã học, dán nguyên câu này)</summary>

@@ -20,15 +20,9 @@ Giai đoạn 4 · Tuần 30: Khung phân tích tấn công · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Pyramid of Pain xếp các loại chỉ dấu (hash, IP, domain, công cụ, TTP) theo mức gây khó cho kẻ tấn công khi bị chặn. Chặn hash rất dễ bị né; chặn được TTP (cách hành động) mới thật sự làm chúng đau.
 
 ### Việc phải làm
 

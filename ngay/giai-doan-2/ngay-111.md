@@ -21,9 +21,9 @@ Giai đoạn 2 · Tuần 16: Công cụ tấn công web và OWASP Top 10 · bu�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Juice Shop là ứng dụng web do OWASP làm ra, cố ý đầy lỗi để luyện. Giải thử thách rồi ghép mỗi cái với một mục trong Top 10 giúp biến lý thuyết thành phản xạ. Chạy trong máy ảo của bạn.
 
 ### Việc phải làm
 

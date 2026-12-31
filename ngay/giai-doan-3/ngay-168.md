@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** CORS bảo vệ server hay người dùng?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  CORS bảo vệ NGƯỜI DÙNG, không phải server: nó kiểm soát việc JavaScript ở một trang khác có được đọc phản hồi hay không. Nó không ngăn request tới server.
+
+  </details>
+
 - [ ] **Câu 2.** API dùng token trong header Authorization có bị CSRF không?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Thường thì không: CSRF cổ điển dựa vào cookie tự gửi. Token trong header Authorization phải được JavaScript chủ động gắn, mà trang độc không đọc và gắn được, nên không bị CSRF kiểu đó.
+
+  </details>
+
 - [ ] **Câu 3.** `SameSite=Lax` chặn được POST chéo trang không?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Lax chặn phần lớn POST chéo trang, nhưng vẫn có cách lách (ví dụ ghi đè phương thức), nên vẫn cần token chống CSRF.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

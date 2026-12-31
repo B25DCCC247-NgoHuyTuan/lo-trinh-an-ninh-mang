@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Dương tính giả gây hại gì cho SOC?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Dương tính giả (báo nhầm) làm người trực mất thời gian, lâu dần sinh "mệt mỏi vì cảnh báo" rồi bỏ qua cả cảnh báo thật. Vì vậy luật phải được tinh chỉnh.
+
+  </details>
+
 - [ ] **Câu 2.** Cô lập máy khác tắt máy thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Cô lập là ngắt máy khỏi mạng nhưng vẫn để máy chạy, giữ được bằng chứng trong RAM và tiến trình đang chạy. Tắt máy làm mất những bằng chứng chỉ tồn tại khi máy còn chạy.
+
+  </details>
+
 - [ ] **Câu 3.** IPS khác IDS ở đâu?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  IDS chỉ phát hiện và cảnh báo; IPS nằm chắn trên đường đi và chặn luôn lưu lượng xấu.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

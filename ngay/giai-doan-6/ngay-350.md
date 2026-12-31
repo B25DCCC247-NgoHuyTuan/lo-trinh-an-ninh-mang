@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** So với ngày 1, bạn làm được gì mới?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu tự đánh giá: liệt kê cụ thể những việc ngày 1 chưa làm được mà giờ làm được (dựng lab, đọc pcap, viết báo cáo...). Đọc lại nhật ký ngày 1 để thấy rõ.
+
+  </details>
+
 - [ ] **Câu 2.** Điều gì trong lộ trình không hợp với bạn?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tự nhìn lại: phần nào của lộ trình không hợp với bạn (quá nhanh, quá chậm, không thích mảng nào) để điều chỉnh cách học tiếp.
+
+  </details>
+
 - [ ] **Câu 3.** Ba tháng tới bạn đào sâu mảng nào?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tự chọn: ba tháng tới đào sâu mảng nào (SOC, pentest, cloud, AppSec...) dựa trên phần bạn thấy quên giờ khi làm.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

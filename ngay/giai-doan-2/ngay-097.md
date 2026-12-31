@@ -21,9 +21,9 @@ Giai đoạn 2 · Tuần 14: Mối đe dọa và lỗ hổng · buổi thực h�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Người quản lý cần biết nên vá gì trước và vì sao, không cần thuật ngữ. Xếp theo rủi ro thật (kết hợp điểm CVSS với việc có đang bị khai thác), nêu tác động bằng ngôn ngữ nghiệp vụ, kèm thời gian và công sức ước lượng.
 
 ### Việc phải làm
 

@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Luật quá rộng và quá hẹp hại thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Luật quá rộng: nhiều báo nhầm, người trực mệt rồi bỏ qua. Luật quá hẹp: bỏ sót biến thể của cùng một tấn công. Phải cân bằng và tinh chỉnh.
+
+  </details>
+
 - [ ] **Câu 2.** Sigma giải quyết vấn đề gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Sigma cho phép viết luật phát hiện MỘT LẦN theo định dạng chung, rồi dịch sang nhiều SIEM khác nhau, khỏi phải viết lại cho từng hệ.
+
+  </details>
+
 - [ ] **Câu 3.** Khi nào dùng YARA thay vì hash?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Dùng YARA khi muốn bắt cả một HỌ mã độc theo đặc điểm nội dung (chuỗi, cấu trúc) thay vì một file cụ thể. Hash chỉ khớp đúng một file; đổi một byte là hash đã khác.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

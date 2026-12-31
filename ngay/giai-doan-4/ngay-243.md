@@ -21,15 +21,9 @@ Giai đoạn 4 · Tuần 35: Giám sát Windows và mã độc · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+"Sống nhờ công cụ sẵn có" (LOLBAS) là dùng chính công cụ hợp pháp của Windows (certutil, mshta, rundll32, PowerShell) để làm việc xấu, khó phát hiện vì chúng vốn hợp lệ. Nhìn vào tham số bất thường của chúng.
 
 ### Việc phải làm
 

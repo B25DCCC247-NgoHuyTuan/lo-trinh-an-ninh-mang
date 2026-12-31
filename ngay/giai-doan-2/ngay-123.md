@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 18: Công cụ phòng thủ, kiến trúc, định danh
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Định danh và truy cập: MFA thêm lớp ngoài mật khẩu; SSO cho đăng nhập một lần; SAML, OAuth, OIDC là các giao thức liên kết danh tính; passkey chống phishing vì gắn với đúng tên miền; RBAC cấp quyền theo vai trò.
 
 ### Việc phải làm
 

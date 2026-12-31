@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao phải đổi session ID sau đăng nhập?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Để chống session fixation: nếu kẻ tấn công ép nạn nhân dùng một session ID biết trước, việc đổi ID ngay sau khi đăng nhập làm ID cũ đó trở nên vô dụng.
+
+  </details>
+
 - [ ] **Câu 2.** Token đặt lại mật khẩu cần 3 tính chất gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Token đặt lại mật khẩu cần: dùng một lần, có hạn dùng (hết hạn sớm), và gắn đúng người yêu cầu (ngẫu nhiên, không đoán được, không dùng cho tài khoản khác).
+
+  </details>
+
 - [ ] **Câu 3.** "Sai mật khẩu" và "Sai tài khoản" nên hiển thị thế nào?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Hiển thị giống hệt nhau cho cả hai ("Sai tài khoản hoặc mật khẩu"), và thời gian phản hồi đều nhau, để không lộ tài khoản nào tồn tại.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

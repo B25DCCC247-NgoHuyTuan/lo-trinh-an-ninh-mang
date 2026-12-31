@@ -20,9 +20,9 @@ Giai đoạn 2 · Tuần 15: Khai thác cơ bản trong lab · buổi thực hà
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+EternalBlue (MS17-010) là lỗ hổng SMBv1 từng gây ra WannaCry năm 2017. Bài học lớn: bản vá ra trước mã độc gần hai tháng, chỉ máy chưa vá mới dính. Phòng: vá kịp, tắt SMBv1, chặn cổng 445 đi ra ngoài.
 
 ### Việc phải làm
 
@@ -31,9 +31,9 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Với room TryHackMe:** gõ đúng tên room vào ô tìm kiếm, bấm **Join Room**. Đọc hết một task, tự làm lại thao tác trong máy ảo hoặc AttackBox, rồi mới trả lời câu hỏi. Đừng dán đáp án tìm trên mạng: điểm có tăng, bài sau vẫn kẹt.
-2. **Cuối mỗi room,** đóng trang, viết 3 dòng: kỹ thuật này là gì, dấu hiệu nhận ra, cách phòng.
-3. **Phần đọc:** đọc mục lục và phần tóm tắt trước, viết ra 3 câu hỏi bạn muốn trả lời, rồi chỉ đọc kỹ đoạn trả lời được chúng.
+1. Làm room Blue trên máy ảo hoặc AttackBox, ghi lại từng bước.
+2. Đọc lại sự kiện WannaCry 2017: nó lan thế nào, vì sao nhanh, ai bị nặng.
+3. Viết writeup đầy đủ. Nửa sau của bài tập trung vào cách PHÁT HIỆN và PHÒNG, không chỉ cách khai thác.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

@@ -21,15 +21,9 @@ Giai đoạn 2 · Tuần 19: Quản trị rủi ro, an ninh AI, thi thử · 1,5
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Ứng dụng dùng LLM có rủi ro riêng: prompt injection (lệnh chèn qua dữ liệu nó đọc), lộ dữ liệu qua chatbot, đầu độc dữ liệu huấn luyện, và ảo giác (bịa). OWASP có danh sách Top 10 riêng cho ứng dụng LLM.
 
 ### Việc phải làm
 
@@ -38,8 +32,9 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
-2. **Phần đọc:** đọc mục lục và phần tóm tắt trước, viết ra 3 câu hỏi bạn muốn trả lời, rồi chỉ đọc kỹ đoạn trả lời được chúng.
+1. Đọc OWASP Top 10 cho ứng dụng LLM (tìm "OWASP LLM Top 10").
+2. Viết ví dụ cụ thể cho 5 mục, liên hệ với một app chatbot giả định.
+3. Giải thích được prompt injection gián tiếp: lệnh giấu trong tài liệu/trang web mà AI đọc, rồi AI làm theo.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

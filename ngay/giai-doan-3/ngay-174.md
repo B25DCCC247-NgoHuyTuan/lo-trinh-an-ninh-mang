@@ -20,9 +20,9 @@ Giai đoạn 3 · Tuần 25: SSRF, XXE, command injection, tải file lên · bu
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Upload an toàn: đổi tên file, kiểm tra nội dung thật (không chỉ phần mở rộng), giới hạn dung lượng, và lưu NGOÀI thư mục web để file không chạy được. Tự thử các kiểu tấn công vừa học, phải bị chặn.
 
 ### Việc phải làm
 
@@ -30,7 +30,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
+1. Thêm chức năng ảnh đại diện vào app: đổi tên file khi lưu (không dùng tên gốc).
+2. Kiểm tra nội dung thật (magic bytes), không tin phần mở rộng hay Content-Type.
+3. Giới hạn dung lượng; lưu file ngoài web root để không truy cập/chạy trực tiếp được.
+4. Tự thử 3 kiểu tấn công trong lab (web shell, đổi Content-Type, path traversal), tất cả phải bị chặn.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

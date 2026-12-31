@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Bạn trả lời thế nào khi không biết?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Khi không biết: nói thật là chưa biết, rồi trình bày cách bạn sẽ tìm ra (tra tài liệu, thử giả thuyết). Người phỏng vấn đánh giá cách nghĩ, không đòi bạn biết hết.
+
+  </details>
+
 - [ ] **Câu 2.** Vì sao chọn an ninh mạng?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu tự trả lời: vì sao chọn an ninh mạng, nêu lý do thật của bạn kèm một ví dụ cụ thể (một bài lab, một sự cố đã đọc) cho thấy hứng thú thật.
+
+  </details>
+
 - [ ] **Câu 3.** AI thay đổi công việc này thế nào và bạn thích nghi ra sao?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  AI tự động hóa phần việc lặp (phân loại cảnh báo mức thấp, quét cơ bản), nên giá trị dồn về phần cần phán đoán, điều tra sâu, viết luật, ra quyết định. Thích nghi bằng cách học phần AI khó thay, dùng AI như công cụ, và biết giới hạn của nó.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

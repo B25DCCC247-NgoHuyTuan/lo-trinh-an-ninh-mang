@@ -20,9 +20,9 @@ Giai đoạn 2 · Tuần 19: Quản trị rủi ro, an ninh AI, thi thử · bu�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Đây là bài tự chấm cuối giai đoạn 2 bằng đề thứ hai, mục tiêu đạt từ 80%. Viết một bản đồ kiến thức một trang để thấy mình đã nối được các mảnh với nhau chưa.
 
 ### Việc phải làm
 
@@ -31,7 +31,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Ôn các chủ đề đạt dưới 70% ở đề ngày 131.
+2. Làm đề thứ hai, bấm giờ như thi thật.
+3. Nếu chưa đạt 80%, dành thêm vài ngày ôn phần yếu rồi làm đề thứ ba, chưa sang giai đoạn 3.
+4. Vẽ bản đồ kiến thức một trang nối các khái niệm lớn của giai đoạn 1 và 2.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

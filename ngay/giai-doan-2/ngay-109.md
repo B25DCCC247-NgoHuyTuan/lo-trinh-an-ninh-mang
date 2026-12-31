@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 16: Công cụ tấn công web và OWASP Top 10 · 1,5-
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+OWASP Top 10:2025 là danh sách 10 rủi ro web phổ biến nhất, cập nhật năm 2025. Nhóm đầu (room IAAA Failures) xoay quanh định danh, xác thực, phân quyền và ghi log — nơi nhiều lỗi nghiêm trọng nhất nằm. A01:2025 là Broken Access Control.
 
 ### Việc phải làm
 

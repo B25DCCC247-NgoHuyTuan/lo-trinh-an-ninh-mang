@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** `www-data` chạy `bash` có bình thường không?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Không bình thường. `www-data` là tài khoản chạy web server; nó sinh ra bash/sh thường là dấu hiệu web shell hoặc command injection.
+
+  </details>
+
 - [ ] **Câu 2.** Kẻ tấn công duy trì trên Linux bằng cách nào? Kể 4 cách
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  4 cách duy trì trên Linux: thêm khóa vào `authorized_keys`; tạo cron job; tạo systemd service; thêm tài khoản mới hoặc sửa `.bashrc`/profile. (Hoặc cài một SUID backdoor.)
+
+  </details>
+
 - [ ] **Câu 3.** Thiếu log nào thì bạn mù?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Thiếu log tạo tiến trình (ví dụ auditd execve) và log dòng lệnh thì gần như mù với việc kẻ tấn công thật sự chạy gì.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

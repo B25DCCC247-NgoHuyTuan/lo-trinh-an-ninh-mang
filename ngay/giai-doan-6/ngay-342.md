@@ -20,9 +20,9 @@ Giai đoạn 6 · Tuần 49: Luyện phỏng vấn · buổi thực hành, 2,5-3
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Phỏng vấn thử dưới áp lực thật 45 phút, xin nhận xét thẳng, chọn 5 điểm cần sửa rồi luyện lại.
 
 ### Việc phải làm
 

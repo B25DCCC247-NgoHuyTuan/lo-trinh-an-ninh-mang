@@ -21,15 +21,9 @@ Giai đoạn 5, nhánh A · Tuần 41: Truy vấn nâng cao với dữ liệu l�
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Boss of the SOC (BOTS) là bộ dữ liệu luyện tập công khai của Splunk. Nạp vào, xem có những sourcetype nào, đếm sự kiện theo từng nguồn.
 
 ### Việc phải làm
 

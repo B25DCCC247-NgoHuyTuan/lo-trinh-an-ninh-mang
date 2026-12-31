@@ -21,9 +21,9 @@ Giai đoạn 5, nhánh A · Tuần 46: Ứng phó sự cố, săn tìm, cloud ·
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Nhờ người khác tạo một sự cố bạn không biết trước trong lab, rồi xử lý trọn vẹn. Báo cáo phải có phần rút kinh nghiệm.
 
 ### Việc phải làm
 

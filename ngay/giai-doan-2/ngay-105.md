@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Reverse shell vì sao hay lọt tường lửa hơn bind shell?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Reverse shell cho máy nạn nhân chủ động nối RA NGOÀI tới kẻ tấn công, đi theo chiều mà tường lửa thường cho phép ra. Bind shell mở một cổng nghe trên nạn nhân, mà tường lửa vào thường chặn.
+
+  </details>
+
 - [ ] **Câu 2.** Bản vá MS17-010 có trước hay sau WannaCry?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Bản vá MS17-010 ra tháng 3/2017, TRƯỚC WannaCry (tháng 5/2017). Những máy chưa cài bản vá đó mới bị.
+
+  </details>
+
 - [ ] **Câu 3.** Dấu hiệu nào trong log cho thấy EternalBlue?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Dấu hiệu EternalBlue: lưu lượng SMBv1 bất thường tới cổng 445, chuỗi gói trans2 lạ; trên máy có tiến trình con sinh ra từ dịch vụ; IDS kêu luật cho CVE-2017-0144.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

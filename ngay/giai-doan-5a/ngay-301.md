@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Tắt máy làm mất gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tắt máy làm mất mọi thứ chỉ có trong RAM: tiến trình đang chạy, kết nối mạng, khóa mã hóa, mã độc không file. Vì vậy thu RAM trước khi tắt.
+
+  </details>
+
 - [ ] **Câu 2.** `svchost.exe` bình thường có cha là ai?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  `svchost.exe` bình thường có cha là `services.exe`. Nếu cha là tiến trình khác (ví dụ một tiến trình người dùng), rất đáng nghi.
+
+  </details>
+
 - [ ] **Câu 3.** `malfind` có dương tính giả không?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Có. `malfind` có thể báo nhầm với phần mềm hợp lệ dùng kỹ thuật nạp mã động (JIT, trình đóng gói hợp pháp). Phải kiểm chứng thêm, không kết luận chỉ vì malfind kêu.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh A · Tuần 47: Tự động hóa, AI và dự án tổng
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Bài kiểm tra nhánh A: bấm giờ 4 tiếng, làm một bài CyberDefenders mức trung bình và viết báo cáo đầy đủ.
 
 ### Việc phải làm
 

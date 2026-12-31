@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh A · Tuần 42: Điều tra máy Windows · buổi thực
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Giải một bài điều tra Windows có sẵn, viết báo cáo có dòng thời gian và nguồn chứng cứ cho từng dòng.
 
 ### Việc phải làm
 

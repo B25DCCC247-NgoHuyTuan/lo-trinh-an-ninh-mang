@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh B · Tuần 45: Active Directory · buổi thực hành, 
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Lập bảng 8 kỹ thuật AD: điều kiện cần, dấu vết (Event ID), và cách chặn. Bảng này dùng được để tư vấn khách hàng.
 
 ### Việc phải làm
 

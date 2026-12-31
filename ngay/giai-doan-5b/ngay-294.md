@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** PoC trên GitHub có thể là bẫy, kiểm tra thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  PoC lạ có thể chứa mã hại chính người chạy. Kiểm tra: đọc toàn bộ mã trước khi chạy, chạy trong máy ảo cô lập, cảnh giác mã bị làm rối, lệnh tải thêm từ Internet, hoặc kết nối ra ngoài.
+
+  </details>
+
 - [ ] **Câu 2.** Phiên bản bị ảnh hưởng nhưng đã backport bản vá, nhận ra ra sao?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Khi bản vá được "backport": số phiên bản nhìn như bị ảnh hưởng nhưng nhà phân phối đã vá riêng. Nhận ra bằng cách xem changelog/thông báo của bản phân phối, không chỉ nhìn số phiên bản gốc.
+
+  </details>
+
 - [ ] **Câu 3.** Khi nào không nên thử khai thác thật?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Không nên thử khai thác thật khi: ngoài phạm vi, trên hệ thống sản xuất có thể gây gián đoạn, hoặc khai thác có rủi ro phá dữ liệu; khi đó chỉ chứng minh sự tồn tại của lỗ hổng là đủ.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

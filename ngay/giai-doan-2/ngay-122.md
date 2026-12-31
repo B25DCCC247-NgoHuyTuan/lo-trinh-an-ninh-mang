@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 18: Công cụ phòng thủ, kiến trúc, định danh
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Kiến trúc mạng an toàn chia vùng để một phần thủng không lộ tất cả: DMZ cho dịch vụ công khai, phân đoạn tách CSDL khỏi Internet, bastion làm cửa vào có kiểm soát, WAF lọc tấn công web.
 
 ### Việc phải làm
 
@@ -37,7 +31,10 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Vẽ sơ đồ mạng cho một công ty 50 người: có web công khai, CSDL, và máy văn phòng.
+2. Đặt web ở DMZ, CSDL ở vùng trong không ra Internet, văn phòng ở vùng riêng.
+3. Vẽ rõ tường lửa giữa các vùng và luật cho phép tối thiểu.
+4. Kiểm tra: từ Internet có đường nào chạm thẳng CSDL không? Nếu có thì sửa lại.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

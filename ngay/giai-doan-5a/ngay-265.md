@@ -21,9 +21,9 @@ Giai đoạn 5, nhánh A · Tuần 38: SIEM tại nhà · buổi thực hành, 2
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Tài liệu hóa để dựng lại được lab: viết README đầy đủ với sơ đồ, lệnh cài, lỗi hay gặp. Repo "home-soc-lab" này là thứ cho nhà tuyển dụng xem.
 
 ### Việc phải làm
 

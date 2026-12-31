@@ -21,9 +21,9 @@ Giai đoạn 3 · Tuần 27: Chủ đề nâng cao và báo cáo web đầu tiê
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Bài kiểm tra giai đoạn 3: pentest trọn một ứng dụng cố ý có lỗi và viết báo cáo chuẩn. Đây là sản phẩm đầu tiên nên đưa vào portfolio.
 
 ### Việc phải làm
 
@@ -31,9 +31,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
-3. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Chọn một app cố ý có lỗi (Juice Shop, DVWA hoặc WebGoat), chạy trong lab.
+2. Pentest theo phương pháp: lập bản đồ chức năng, thử từng nhóm lỗi đã học.
+3. Viết báo cáo theo [mau/bao-cao-pentest.md](../../mau/bao-cao-pentest.md): từ 8 lỗi trở lên, có tóm tắt cho lãnh đạo.
+4. Đưa báo cáo vào portfolio (ẩn flag/đáp án nếu nền tảng yêu cầu).
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

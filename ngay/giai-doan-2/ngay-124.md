@@ -21,15 +21,9 @@ Giai đoạn 2 · Tuần 18: Công cụ phòng thủ, kiến trúc, định danh
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Mô hình chia sẻ trách nhiệm trên cloud: nhà cung cấp lo hạ tầng, khách hàng lo cấu hình và dữ liệu của mình. Lỗi hay gặp: bucket để công khai, khóa API lộ trong code. gitleaks quét secret trong repo.
 
 ### Việc phải làm
 
@@ -38,8 +32,10 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần đọc:** đọc mục lục và phần tóm tắt trước, viết ra 3 câu hỏi bạn muốn trả lời, rồi chỉ đọc kỹ đoạn trả lời được chúng.
+1. Đọc mô hình chia sẻ trách nhiệm của AWS, ghi rõ ai lo phần nào.
+2. Cài `gitleaks`, quét một repo của bạn: `gitleaks detect --source .`.
+3. Nếu tìm thấy secret, hiểu rằng xóa file chưa đủ, phải thu hồi/đổi secret đó và xóa khỏi lịch sử.
+4. Mục tiêu: repo không còn secret nào khi quét lại.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

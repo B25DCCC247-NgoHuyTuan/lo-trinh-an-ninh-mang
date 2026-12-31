@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Khi nào phải chuyển lên L2?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Chuyển lên L2 khi việc vượt quyền hạn hoặc kiến thức của L1: cần hành động lớn (cô lập nhiều máy), cần truy cập L1 không có, hoặc là sự cố thật đang lan. Phiếu phải đủ để L2 tiếp nhận ngay.
+
+  </details>
+
 - [ ] **Câu 2.** MTTD và MTTR là gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  MTTD là thời gian trung bình từ lúc sự việc xảy ra tới lúc phát hiện; MTTR là từ lúc phát hiện tới lúc xử lý xong. Cả hai càng nhỏ càng tốt.
+
+  </details>
+
 - [ ] **Câu 3.** Phiếu cảnh báo thiếu gì là vô dụng?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Thiếu kết luận và bước tiếp theo. Một phiếu chỉ liệt kê dữ liệu mà không nói "đây là gì, làm gì tiếp" thì người đọc vẫn phải điều tra lại từ đầu.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

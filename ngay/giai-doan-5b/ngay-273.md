@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** UDP quét chậm vì sao?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Quét UDP chậm vì UDP không bắt tay: cổng đóng có thể không trả lời (phải chờ hết thời gian) hoặc trả ICMP bị giới hạn tốc độ, nên Nmap phải đợi lâu cho mỗi cổng.
+
+  </details>
+
 - [ ] **Câu 2.** Cổng 445 mở, bạn làm gì trước?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Cổng 445 (SMB) mở: liệt kê trước, gồm phiên bản SMB, các chia sẻ (share), phiên null, người dùng; kiểm tra lỗ hổng SMB đã biết. Đừng vội khai thác.
+
+  </details>
+
 - [ ] **Câu 3.** Ghi chú thế nào để 2 tuần sau vẫn viết được báo cáo?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Ghi theo thời gian: lệnh đã chạy, mục tiêu, kết quả, ảnh chụp bằng chứng, giờ. Ghi ngay lúc làm; hai tuần sau trí nhớ không đủ để viết báo cáo.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

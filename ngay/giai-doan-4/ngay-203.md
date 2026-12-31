@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** EDR và SIEM bổ sung nhau thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  EDR nhìn sâu trên từng máy (tiến trình, file); SIEM nhìn rộng, gom log nhiều nguồn để thấy bức tranh toàn cảnh. Kết hợp: SIEM thấy bất thường, EDR cho chi tiết trên máy đó.
+
+  </details>
+
 - [ ] **Câu 2.** Việc gì không nên để SOAR tự làm?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Việc có rủi ro cao hoặc khó đảo ngược: cô lập máy quan trọng, khóa tài khoản, xóa file, nên có người duyệt trước.
+
+  </details>
+
 - [ ] **Câu 3.** `stats count by src_ip` cho ra gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Đếm số sự kiện theo từng địa chỉ nguồn, ví dụ để thấy IP nào tạo nhiều đăng nhập sai nhất.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

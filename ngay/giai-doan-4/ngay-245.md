@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Logon type 3 và 10 khác nhau thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Logon type 3 là đăng nhập qua mạng (truy cập thư mục chia sẻ, chạy lệnh từ xa); type 10 là đăng nhập điều khiển từ xa có giao diện (RDP). Type 10 thường đáng chú ý hơn.
+
+  </details>
+
 - [ ] **Câu 2.** Word sinh ra PowerShell thì nghĩ gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Rất đáng nghi: Word (hay Excel, Outlook) sinh ra PowerShell thường là macro độc đang chạy, một chuỗi điển hình của phishing. Cần điều tra ngay.
+
+  </details>
+
 - [ ] **Câu 3.** Phân tích động nguy hiểm ở điểm nào?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì bạn CHẠY mã độc thật; nếu máy phân tích không cô lập mạng, nó có thể lây ra ngoài, gọi về máy chủ điều khiển, hoặc phá dữ liệu. Phải dùng máy ảo cô lập, có snapshot.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

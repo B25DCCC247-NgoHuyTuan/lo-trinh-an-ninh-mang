@@ -20,15 +20,9 @@ Giai đoạn 4 · Tuần 37: Bài tổng hợp SOC và chọn nhánh · 1,5-2 gi
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Báo cáo sự cố cần hai tầng: tóm tắt cho lãnh đạo và chi tiết cho kỹ thuật. Dài 2-4 trang, đưa vào portfolio.
 
 ### Việc phải làm
 
@@ -36,7 +30,9 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Chọn một bài Boogeyman đã làm.
+2. Viết báo cáo theo [mau/bao-cao-su-co.md](../../mau/bao-cao-su-co.md): tóm tắt cho lãnh đạo, dòng thời gian, phát hiện, cách xử lý, bài học.
+3. Giữ 2-4 trang, đưa vào portfolio.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

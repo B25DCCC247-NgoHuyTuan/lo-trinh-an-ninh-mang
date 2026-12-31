@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh B · Tuần 47: Thử thách và báo cáo tổng kết �
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Bài kiểm tra nhánh B: chọn một capstone, viết báo cáo đầy đủ 8-15 trang cho portfolio.
 
 ### Việc phải làm
 

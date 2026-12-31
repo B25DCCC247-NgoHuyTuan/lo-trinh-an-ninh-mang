@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh A · Tuần 40: Viết luật phát hiện: Sigma và YAR
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Luật không có tài liệu thì khó dùng. Mỗi luật viết một hồ sơ: mục tiêu, ánh xạ ATT&CK, dương tính giả đã biết, và cách điều tra khi nó kêu.
 
 ### Việc phải làm
 

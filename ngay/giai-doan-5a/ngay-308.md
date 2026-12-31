@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Zeek khác Suricata ở mục đích nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Zeek dùng để GHI LẠI và hiểu lưu lượng (biến gói thành log có cấu trúc); Suricata dùng để PHÁT HIỆN theo luật và cảnh báo. Một cái cho bối cảnh, một cái cho cảnh báo.
+
+  </details>
+
 - [ ] **Câu 2.** JA3 giúp gì khi lưu lượng đã mã hóa?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  JA3/JA4 là vân tay của cách một client bắt tay TLS; dù nội dung đã mã hóa, vân tay vẫn giúp nhận ra công cụ hay mã độc quen dùng kiểu bắt tay đó.
+
+  </details>
+
 - [ ] **Câu 3.** Vì sao cần baseline?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Baseline (trạng thái bình thường) để so sánh: không biết "bình thường" trông thế nào thì không nhận ra "bất thường". Mọi phát hiện bất thường đều dựa trên một baseline.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

@@ -21,9 +21,9 @@ Giai đoạn 5, nhánh B · Tuần 40: Trinh sát web và máy chủ web · bu�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Lập bản đồ tấn công hoàn chỉnh cho một app lab mới TRƯỚC khi thử lỗi: bảng chức năng, đầu vào, và lỗi cần thử cho mỗi chỗ.
 
 ### Việc phải làm
 

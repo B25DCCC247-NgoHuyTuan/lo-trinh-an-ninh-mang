@@ -20,9 +20,9 @@ Giai đoạn 4 · Tuần 36: Tình báo mối đe dọa và phân loại bằng 
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Công cụ làm giàu IOC tự động hóa việc tra cứu: nhận danh sách IP/hash, hỏi API miễn phí, xuất CSV. Khóa API để trong biến môi trường, không đưa lên repo.
 
 ### Việc phải làm
 
@@ -31,8 +31,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Viết Python nhận danh sách IP/hash từ file.
+2. Với mỗi mục, gọi API miễn phí (ví dụ AbuseIPDB) để lấy điểm và thông tin.
+3. Xuất kết quả ra CSV.
+4. Để khóa API trong biến môi trường; kiểm tra repo không chứa khóa trước khi đẩy.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

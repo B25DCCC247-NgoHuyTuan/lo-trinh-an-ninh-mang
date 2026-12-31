@@ -21,9 +21,9 @@ Giai đoạn 2 · Tuần 18: Công cụ phòng thủ, kiến trúc, định danh
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Làm cứng (harden) máy chủ là bỏ bớt thứ không cần và đóng cửa không dùng. CIS Benchmark là bộ chuẩn làm cứng; lynis chấm điểm và gợi ý. Mỗi thay đổi phải hiểu vì sao, không bật tắt bừa.
 
 ### Việc phải làm
 
@@ -31,7 +31,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
+1. Trên Ubuntu, chạy `sudo lynis audit system`, đọc điểm "hardening index" và danh sách gợi ý.
+2. Chọn ít nhất 10 mục để sửa (ví dụ cấu hình SSH, quyền file, module kernel không dùng). Hiểu từng mục trước khi sửa.
+3. Chạy lại lynis, so điểm trước và sau.
+4. Lập bảng: mục đã sửa, sửa gì, vì sao an toàn hơn.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

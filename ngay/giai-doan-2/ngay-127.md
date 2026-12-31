@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 19: Quản trị rủi ro, an ninh AI, thi thử · 1,5
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Quản trị rủi ro gồm chính sách, tiêu chuẩn (ISO 27001, NIST CSF) và đánh giá rủi ro. Sổ rủi ro (risk register) ghi mỗi rủi ro kèm khả năng, tác động và người chịu trách nhiệm, để quyết định xử lý cái nào trước.
 
 ### Việc phải làm
 

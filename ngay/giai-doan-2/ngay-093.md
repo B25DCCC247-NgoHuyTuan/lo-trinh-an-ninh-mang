@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 14: Mối đe dọa và lỗ hổng · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Kỹ nghệ xã hội tấn công vào con người, không vào máy: phishing (email), spear phishing (nhắm đích), vishing (gọi điện), smishing (tin nhắn), quishing (mã QR), deepfake (giả giọng, giả mặt). Chung một ruột: tạo thúc ép và lòng tin để bạn hành động vội.
 
 ### Việc phải làm
 
@@ -37,9 +31,9 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. Tìm ví dụ từ nguồn công khai: cảnh báo của ngân hàng, báo chí, cơ quan chức năng. Không bấm link trong tin lừa đảo.
+1. Tìm ví dụ từ nguồn công khai: cảnh báo của ngân hàng, báo chí, cơ quan chức năng. Không bấm link trong các tin đó.
 2. Với mỗi ví dụ, đánh dấu: người gửi, sự thúc ép, đường link, yêu cầu bất thường.
-3. Che số điện thoại, tên thật trong ảnh chụp trước khi lưu.
+3. Che số điện thoại và tên thật trong ảnh chụp trước khi lưu.
 4. Viết trang hướng dẫn cho người nhà: tối đa 5 dấu hiệu và 3 việc cần làm khi nghi ngờ. Đưa một người đọc thử.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.

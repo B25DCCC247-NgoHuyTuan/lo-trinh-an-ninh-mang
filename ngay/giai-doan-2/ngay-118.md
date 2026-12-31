@@ -21,9 +21,9 @@ Giai đoạn 2 · Tuần 17: Phòng thủ căn bản · buổi thực hành, 2,5
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+fail2ban đọc log và tự chặn IP dò mật khẩu. Bài này nối hai phía: bạn tấn công (dò SSH), tìm lại trong log, rồi dựng phòng thủ tự động và thử lại.
 
 ### Việc phải làm
 
@@ -31,7 +31,11 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
+1. Từ máy Kali trong lab, dò mật khẩu SSH vào máy Ubuntu (dùng hydra hoặc thử sai nhiều lần).
+2. Trên Ubuntu, tìm lại toàn bộ trong `/var/log/auth.log`: IP nào, bao nhiêu lần, lúc nào.
+3. Cài `fail2ban`, bật jail cho sshd, đặt ngưỡng (ví dụ 5 lần sai thì chặn 10 phút).
+4. Thử dò lại từ Kali, xác nhận IP bị chặn. Xem `fail2ban-client status sshd`.
+5. Chụp màn hình trước và sau, kèm dòng thời gian.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

@@ -20,9 +20,9 @@ Giai đoạn 4 · Tuần 37: Bài tổng hợp SOC và chọn nhánh · buổi t
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Nhìn lại 37 tuần để chọn hướng chuyên sâu. Đọc tin tuyển dụng thật của cả SOC và pentest, đếm kỹ năng lặp lại, rồi chọn nhánh hợp với bạn.
 
 ### Việc phải làm
 
@@ -30,8 +30,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
-2. **Phần đọc:** đọc mục lục và phần tóm tắt trước, viết ra 3 câu hỏi bạn muốn trả lời, rồi chỉ đọc kỹ đoạn trả lời được chúng.
+1. Xem lại nhật ký: phần nào làm bạn quên giờ, phần nào phải ép mình?
+2. Đọc 10 tin tuyển dụng SOC và 10 tin pentest gần nhất, đếm kỹ năng lặp lại nhiều.
+3. Chọn [Nhánh A: SOC/điều tra](../../giai-doan-5a-soc-dfir.md) hoặc [Nhánh B: Pentest](../../giai-doan-5b-pentest.md).
+4. Viết 5 dòng lý do chọn.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

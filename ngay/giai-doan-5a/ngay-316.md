@@ -20,15 +20,9 @@ Giai đoạn 5, nhánh A · Tuần 46: Ứng phó sự cố, săn tìm, cloud ·
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Kế hoạch ứng phó theo NIST SP 800-61, có vai trò rõ và kênh liên lạc. Viết playbook cho ransomware và cho email bị chiếm, mỗi cái có mốc quyết định và người chịu trách nhiệm.
 
 ### Việc phải làm
 

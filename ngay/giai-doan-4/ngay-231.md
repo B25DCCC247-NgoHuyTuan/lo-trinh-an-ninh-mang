@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao luật IDS cần tinh chỉnh?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì luật mặc định hoặc quá rộng sẽ kêu nhiều báo nhầm, làm người trực mệt; quá hẹp thì bỏ sót biến thể. Phải tinh chỉnh theo môi trường thật.
+
+  </details>
+
 - [ ] **Câu 2.** Quét ngang khác quét dọc?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Quét dọc: dò nhiều cổng trên MỘT máy (tìm dịch vụ). Quét ngang: dò MỘT cổng trên nhiều máy (tìm máy nào có dịch vụ đó).
+
+  </details>
+
 - [ ] **Câu 3.** Tuồn dữ liệu qua DNS để lại dấu vết gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tuồn qua DNS để lại: nhiều truy vấn DNS bất thường, tên miền con dài/ngẫu nhiên, lượng dữ liệu qua cổng 53 cao, truy vấn tới tên miền không uy tín.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

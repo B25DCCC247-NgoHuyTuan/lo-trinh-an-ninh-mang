@@ -21,15 +21,9 @@ Giai đoạn 2 · Tuần 16: Công cụ tấn công web và OWASP Top 10 · 1,5-
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Burp là proxy đứng giữa trình duyệt và server, cho bạn xem và sửa mọi request. Đây là công cụ chính của bảo mật web. Security header là các header server gửi để trình duyệt tự bảo vệ người dùng.
 
 ### Việc phải làm
 

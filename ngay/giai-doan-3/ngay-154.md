@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao lọc dấu nháy không phải cách sửa đúng?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì còn nhiều cách chèn khác (không cần dấu nháy, dùng mã hóa, dùng số) nên lọc dấu nháy dễ sót. Cách đúng là tham số hóa: dữ liệu không bao giờ được coi là câu lệnh.
+
+  </details>
+
 - [ ] **Câu 2.** Blind SQLi lấy dữ liệu ra bằng cách nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Blind SQLi lấy dữ liệu bằng cách suy luận từng chút: gửi điều kiện đúng/sai rồi xem trang phản hồi khác nhau, hoặc đo thời gian (lệnh gây trễ), lần ra từng ký tự.
+
+  </details>
+
 - [ ] **Câu 3.** Tài khoản CSDL của app nên có quyền gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tài khoản CSDL của app nên có quyền tối thiểu: chỉ đọc/ghi đúng bảng cần, không dùng tài khoản quản trị, không được xóa bảng hay đọc bảng hệ thống.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

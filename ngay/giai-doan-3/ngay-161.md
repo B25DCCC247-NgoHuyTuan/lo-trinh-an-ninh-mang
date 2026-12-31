@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** React đã chặn XSS mặc định, còn hở ở đâu?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  React tự encode khi render nội dung, nhưng vẫn hở nếu dùng `dangerouslySetInnerHTML`, chèn vào `href`/`src`, hoặc có DOM XSS trong code JS bạn tự viết.
+
+  </details>
+
 - [ ] **Câu 2.** CSP thay được encode không?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Không thay được. CSP là lớp lưới an toàn khi phòng thủ chính (encode đúng ngữ cảnh) bị sót; vẫn phải encode đầu ra.
+
+  </details>
+
 - [ ] **Câu 3.** Source và sink là gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Source là nơi dữ liệu kẻ tấn công đi vào (ví dụ `location.hash`, tham số URL); sink là nơi nguy hiểm mà dữ liệu đó chảy tới (ví dụ `innerHTML`, `eval`).
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

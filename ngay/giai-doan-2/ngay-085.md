@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 13: Nguyên lý bảo mật · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+CIA là ba mục tiêu của bảo mật: Bí mật (Confidentiality), Toàn vẹn (Integrity), Sẵn sàng (Availability). AAA là cách thực thi: Xác thực (bạn là ai), Phân quyền (được làm gì), Ghi vết (đã làm gì). Phòng thủ nhiều lớp đặt nhiều rào để một lớp thủng vẫn còn lớp sau; quyền tối thiểu và zero trust giảm thiệt hại khi một phần bị chiếm.
 
 ### Việc phải làm
 

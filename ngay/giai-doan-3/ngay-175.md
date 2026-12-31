@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Địa chỉ 169.254.169.254 là gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Là địa chỉ metadata của máy ảo trên cloud (link-local). SSRF chạm được tới nó có thể lấy khóa và thông tin cấu hình của máy, nên đây là mục tiêu kinh điển của SSRF.
+
+  </details>
+
 - [ ] **Câu 2.** Vì sao kiểm tra Content-Type là chưa đủ?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì Content-Type do client gửi nên sửa được dễ dàng. Phải kiểm tra nội dung thật của file và lưu sao cho không chạy được.
+
+  </details>
+
 - [ ] **Câu 3.** SSRF nằm trong mục nào của OWASP Top 10:2025?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Trong OWASP Top 10:2025, SSRF được GỘP vào A01 Broken Access Control (ở bản 2021 nó là mục riêng A10).
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

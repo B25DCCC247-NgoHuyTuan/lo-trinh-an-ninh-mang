@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao phải thử, không chỉ tin vào luật có sẵn?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì luật có sẵn chưa chắc hợp môi trường của bạn và chưa chắc thật sự kêu. Thử (ví dụ bằng Atomic Red Team) mới biết lab của bạn thấy được gì, mù ở đâu.
+
+  </details>
+
 - [ ] **Câu 2.** Có log nhưng không cảnh báo thì có ích không?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Có ích một phần: có log thì điều tra ngược được sau khi đã biết có sự cố, nhưng không có cảnh báo thì không ai biết để điều tra lúc đang xảy ra. Cần cả hai.
+
+  </details>
+
 - [ ] **Câu 3.** Kỹ thuật nào không nên cảnh báo riêng lẻ?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Kỹ thuật quá phổ biến trong hoạt động bình thường (ví dụ chạy PowerShell, truy vấn DNS) không nên cảnh báo riêng lẻ, sẽ ngập báo nhầm; nên kết hợp nhiều dấu hiệu.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

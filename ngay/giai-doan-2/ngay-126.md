@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Khách hàng hay nhà cung cấp chịu trách nhiệm vá hệ điều hành trên IaaS?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Trên IaaS, khách hàng chịu trách nhiệm vá hệ điều hành và mọi thứ bên trên nó; nhà cung cấp chỉ lo phần hạ tầng vật lý và lớp ảo hóa bên dưới.
+
+  </details>
+
 - [ ] **Câu 2.** MFA bằng SMS yếu ở đâu?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  MFA bằng SMS yếu vì tin nhắn có thể bị chặn, bị chuyển hướng qua tấn công SIM swap, hoặc lộ qua mạng báo hiệu. Ứng dụng tạo mã hoặc passkey an toàn hơn.
+
+  </details>
+
 - [ ] **Câu 3.** WAF có thay được việc sửa code không?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Không. WAF chỉ lọc bớt tấn công ở phía trước và mua thời gian; lỗ hổng vẫn nằm trong code và vẫn phải sửa tận gốc.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

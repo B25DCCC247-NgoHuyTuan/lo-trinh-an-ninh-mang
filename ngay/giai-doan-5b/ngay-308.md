@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** `sudo -l` cho biết gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  `sudo -l` cho biết người dùng hiện tại được phép chạy lệnh gì bằng sudo. Đây là việc đầu tiên khi leo quyền trên Linux: một lệnh sudo cấu hình sai thường mở đường lên root.
+
+  </details>
+
 - [ ] **Câu 2.** Vì sao cron chạy bằng root với script ai cũng sửa được là nguy hiểm?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì cron chạy script đó bằng quyền root theo lịch; nếu ai cũng sửa được script, kẻ tấn công chỉ cần ghi lệnh của mình vào đó rồi đợi cron chạy bằng root.
+
+  </details>
+
 - [ ] **Câu 3.** Phòng thủ phát hiện leo quyền bằng log nào?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Phòng thủ phát hiện leo quyền qua: log tạo tiến trình (execve, Event 4688), log sudo và `auth.log`, auditd theo dõi file nhạy cảm, và cảnh báo khi một tiến trình đổi sang UID 0.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

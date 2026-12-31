@@ -20,9 +20,9 @@ Giai đoạn 4 · Tuần 31: Phân tích email lừa đảo · buổi thực hà
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Script phân tích email tự động hóa việc lặp lại: đọc file .eml, rút header, kết quả SPF/DKIM/DMARC, URL, hash file đính kèm. Đưa lên GitHub thành một công cụ.
 
 ### Việc phải làm
 
@@ -30,9 +30,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
-3. **Phần đọc:** đọc mục lục và phần tóm tắt trước, viết ra 3 câu hỏi bạn muốn trả lời, rồi chỉ đọc kỹ đoạn trả lời được chúng.
+1. Viết Python đọc file `.eml`: rút các header quan trọng (From, Return-Path, Received).
+2. In kết quả SPF/DKIM/DMARC, liệt kê URL, tính hash của file đính kèm (không mở file).
+3. Thử với 3 email mẫu, chạy đúng cả ba.
+4. Đưa lên GitHub kèm README; không đưa email thật chứa dữ liệu cá nhân.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

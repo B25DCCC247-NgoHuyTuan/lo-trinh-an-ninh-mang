@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh B · Tuần 46: Mảng mở rộng, script và báo cáo 
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Viết lại báo cáo giai đoạn 3 cho ngắn và rõ hơn, so với các báo cáo pentest công khai mẫu.
 
 ### Việc phải làm
 

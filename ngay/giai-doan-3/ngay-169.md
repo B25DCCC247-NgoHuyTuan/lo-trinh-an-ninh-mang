@@ -20,15 +20,9 @@ Giai đoạn 3 · Tuần 25: SSRF, XXE, command injection, tải file lên · 1,
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+SSRF là khi server bị lừa tự gửi request tới địa chỉ do kẻ tấn công chọn, thường để chạm tới dịch vụ nội bộ hay metadata cloud mà tường lửa ngoài không chặn được. Trong OWASP Top 10:2025, SSRF được gộp vào A01 Broken Access Control.
 
 ### Việc phải làm
 

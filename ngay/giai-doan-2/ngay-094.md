@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 14: Mối đe dọa và lỗ hổng · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+CVE là mã của một lỗ hổng; CVSS là điểm mức độ nghiêm trọng 0-10; KEV là danh mục của CISA liệt kê lỗ hổng ĐANG bị khai thác thật. Điểm CVSS cao chưa chắc cần vá gấp bằng một lỗ hổng điểm vừa nhưng có trong KEV.
 
 ### Việc phải làm
 
@@ -40,7 +34,7 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 1. Mở danh mục CISA KEV (link ở [tai-nguyen.md](../../tai-nguyen.md)), chọn 5 CVE của sản phẩm bạn biết.
 2. Tra từng CVE trên NVD: điểm CVSS, điều kiện khai thác, bản vá.
 3. Lập bảng: CVE, sản phẩm, CVSS, có trong KEV từ ngày nào, có liên quan tới máy bạn không.
-4. Tìm thêm một CVE điểm cao nhưng không có trong KEV, so sánh và viết 5 dòng: vá cái nào trước, vì sao.
+4. Tìm thêm một CVE điểm cao nhưng KHÔNG có trong KEV, so sánh và viết 5 dòng: nên vá cái nào trước, vì sao.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

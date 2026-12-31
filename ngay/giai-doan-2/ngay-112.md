@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** A01:2025 là gì và vì sao đứng đầu?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  A01:2025 là Broken Access Control (phá vỡ kiểm soát truy cập). Nó đứng đầu vì xuất hiện ở rất nhiều ứng dụng và hậu quả nặng: người dùng làm được việc ngoài quyền của mình. Bản 2025 còn gộp cả SSRF vào nhóm này.
+
+  </details>
+
 - [ ] **Câu 2.** Lỗi chuỗi cung ứng phần mềm là gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Lỗi chuỗi cung ứng phần mềm (mục mới năm 2025): rủi ro đến từ thư viện, gói phụ thuộc, công cụ build mà bạn dùng lại; một gói bị cài mã độc hoặc có lỗ hổng là cả ứng dụng dính theo.
+
+  </details>
+
 - [ ] **Câu 3.** Khóa tài khoản sau 5 lần sai có mặt trái nào?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Mặt trái của khóa tài khoản sau 5 lần sai: kẻ tấn công cố tình nhập sai để khóa tài khoản người khác (một kiểu từ chối dịch vụ). Vì vậy nên kết hợp giới hạn theo IP, CAPTCHA, hoặc làm chậm thay vì khóa cứng.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

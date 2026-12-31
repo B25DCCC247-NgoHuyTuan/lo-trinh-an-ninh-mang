@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** FIM phát hiện được gì và bỏ sót gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  FIM (giám sát toàn vẹn file) phát hiện file bị thêm, sửa, xóa ở nơi bạn canh (ví dụ `/etc`). Nó bỏ sót thay đổi ở nơi không canh, không biết nội dung thay đổi có xấu không, và không bắt được việc chỉ đọc file.
+
+  </details>
+
 - [ ] **Câu 2.** Log nào tốn dung lượng nhất mà ít giá trị?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Log tốn dung lượng mà ít giá trị thường là log gỡ lỗi (debug) chi tiết, hoặc log lưu lượng đầy đủ không chọn lọc. Cần cân nhắc lưu cái gì.
+
+  </details>
+
 - [ ] **Câu 3.** Kẻ tấn công xóa log cục bộ thì bạn còn gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Nếu đã gửi log về SIEM hoặc máy khác thì vẫn còn bản đó, đây là lý do phải chuyển log ra khỏi máy. Ngoài ra còn log ở thiết bị mạng, ở máy khác, và bộ nhớ nếu máy còn chạy.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

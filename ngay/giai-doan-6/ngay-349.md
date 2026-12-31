@@ -20,9 +20,9 @@ Giai đoạn 6 · Tuần 50: Nộp đơn và kế hoạch năm sau · buổi th�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Học suốt đời: viết 3 mục tiêu cho năm sau và một lịch 5 giờ mỗi tuần. Đây là cách giữ đà sau khi hết lộ trình.
 
 ### Việc phải làm
 

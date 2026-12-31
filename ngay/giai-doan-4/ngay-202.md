@@ -20,9 +20,9 @@ Giai đoạn 4 · Tuần 29: Công cụ lõi: EDR, SIEM, SOAR · buổi thực h
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Dashboard giúp người trực nhìn phát ra ngay bất thường. Mỗi ô trả lời một câu hỏi; chọn kiểu biểu đồ hợp với dữ liệu (theo giờ dùng đường, xếp hạng dùng cột hoặc bảng).
 
 ### Việc phải làm
 
@@ -31,9 +31,9 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 ### Làm từng bước
 
 1. Viết và chạy riêng từng truy vấn cho 4 ô trước, đúng số liệu rồi mới đưa lên dashboard.
-2. Trong Splunk: chạy truy vấn, chọn **Save As > Dashboard Panel**.
-3. Chọn kiểu hiển thị hợp: theo giờ dùng đường, xếp hạng dùng cột ngang hoặc bảng.
-4. Tạo lại cuộc dò mật khẩu trong lab, nhìn dashboard xem có thấy trong 10 giây không. Chưa thấy thì sửa.
+2. Trong Splunk, chạy truy vấn rồi chọn Save As > Dashboard Panel.
+3. 4 ô: đăng nhập sai theo giờ, IP sai nhiều nhất, mã lỗi web, tài khoản mới tạo.
+4. Tạo lại cuộc dò mật khẩu trong lab, nhìn dashboard xem có phát hiện trong 10 giây không. Chưa thì sửa.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

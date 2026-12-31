@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh A · Tuần 39: Mô phỏng tấn công và đo độ ph�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Dùng ATT&CK Navigator tô ba màu: có cảnh báo, chỉ có log, không thấy gì. Rồi từ các ô yếu, chọn 5 việc ưu tiên cho tuần sau.
 
 ### Việc phải làm
 

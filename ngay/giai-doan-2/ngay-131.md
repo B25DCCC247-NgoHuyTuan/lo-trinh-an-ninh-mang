@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 19: Quản trị rủi ro, an ninh AI, thi thử · 1,5
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Hôm nay làm quen cấu trúc đề Security+ và dạng câu hỏi tình huống, đồng thời đo xem mình yếu domain nào để ôn trúng thay vì học dàn trải.
 
 ### Việc phải làm
 
@@ -37,10 +31,10 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. Chọn đề Security+ SY0-701 của nguồn chính thống hoặc sách luyện thi. Tránh các trang bán "đề thật".
+1. Chọn một đề thử Security+ từ nguồn chính thống hoặc sách luyện thi. Tránh các trang rao bán "đề thật".
 2. Bấm giờ 90 phút, ngồi một mạch, không tra cứu. Đánh dấu câu nào bạn đoán mò.
 3. Chấm điểm theo từng domain. Câu đoán mò mà đúng vẫn tính là chưa biết.
-4. Với mỗi câu sai, viết một dòng: sai vì chưa học, nhớ nhầm hay đọc ẩu.
+4. Với mỗi câu sai, viết một dòng: sai vì chưa học, nhớ nhầm, hay đọc ẩu.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

@@ -20,9 +20,9 @@ Giai đoạn 2 · Tuần 13: Nguyên lý bảo mật · buổi thực hành, 2,5
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+STRIDE là khung nghĩ ra nguy cơ theo 6 loại: Spoofing (giả danh), Tampering (sửa trộm), Repudiation (chối bỏ), Information disclosure (lộ tin), Denial of service (từ chối dịch vụ), Elevation of privilege (leo quyền). Vẽ luồng dữ liệu rồi soi từng điểm theo 6 loại này.
 
 ### Việc phải làm
 
@@ -30,8 +30,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Vẽ sơ đồ luồng dữ liệu của app đăng nhập (tuần 8): trình duyệt, server, CSDL, và dữ liệu đi giữa chúng.
+2. Với mỗi thành phần và mỗi đường dữ liệu, hỏi lần lượt 6 câu theo STRIDE: có thể bị giả danh, sửa trộm, chối bỏ, lộ tin, từ chối dịch vụ, leo quyền không?
+3. Liệt kê ít nhất 8 nguy cơ tìm được, mỗi nguy cơ kèm một cách giảm.
+4. Xếp bảng theo mức nghiêm trọng, ghi lý do xếp hạng.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

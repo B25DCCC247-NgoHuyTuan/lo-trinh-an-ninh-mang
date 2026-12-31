@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Hành động nào không bao giờ để tự động?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Hành động không bao giờ để tự động hoàn toàn: những thứ khó đảo ngược và ảnh hưởng lớn, như xóa dữ liệu, tắt hệ thống sản xuất, khóa tài khoản quan trọng. Luôn cần người duyệt.
+
+  </details>
+
 - [ ] **Câu 2.** AI sai ở loại cảnh báo nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  AI hay sai ở cảnh báo cần nhiều bối cảnh và phán đoán (lỗi logic, hoạt động hợp lệ nhưng bất thường), và dễ bị đánh lừa nếu log chứa lệnh chèn (prompt injection).
+
+  </details>
+
 - [ ] **Câu 3.** Kể dự án của bạn trong 60 giây
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu luyện nói: 60 giây kể dự án, gồm vấn đề, bạn dựng gì, phát hiện gì, kết quả. Tập đến khi trôi chảy.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

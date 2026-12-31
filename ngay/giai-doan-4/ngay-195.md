@@ -21,9 +21,9 @@ Giai đoạn 4 · Tuần 28: Công việc của SOC · buổi thực hành, 2,5-
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Hôm nay luyện viết phiếu cảnh báo ngắn mà đủ. Mỗi phiếu dưới 150 từ, luôn có kết luận và bước tiếp theo rõ ràng.
 
 ### Việc phải làm
 
@@ -31,8 +31,9 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Tự nghĩ 5 tình huống: dò mật khẩu, email lừa đảo, USB lạ, quét cổng, tải file lạ.
+2. Viết 5 phiếu theo [mau/phieu-canh-bao.md](../../mau/phieu-canh-bao.md), mỗi phiếu dưới 150 từ.
+3. Mỗi phiếu phải có kết luận (thật/nhầm/cần điều tra) và bước tiếp theo.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

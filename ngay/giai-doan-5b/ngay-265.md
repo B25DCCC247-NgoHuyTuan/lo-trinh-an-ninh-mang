@@ -21,9 +21,9 @@ Giai đoạn 5, nhánh B · Tuần 38: Quy trình pentest và trinh sát · bu�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Việc đầu tiên của mọi dự án là hồ sơ phạm vi và quy tắc thực hiện (rules of engagement): mục tiêu, thời gian, việc cấm, người liên hệ khẩn. Không có nó thì không bắt đầu.
 
 ### Việc phải làm
 

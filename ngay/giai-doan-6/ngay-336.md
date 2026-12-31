@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Dự án nào kể hay nhất?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu tự chọn: dự án kể hay nhất là dự án bạn giải thích trôi chảy nhất và cho thấy rõ vấn đề, cách làm, kết quả. Chọn nó mở đầu portfolio.
+
+  </details>
+
 - [ ] **Câu 2.** Dòng nào trong CV bạn sợ bị hỏi? Sửa hoặc bỏ
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tự rà: dòng nào trong CV mà bạn sợ bị hỏi (vì chưa làm thật, hoặc phóng đại) thì sửa cho đúng hoặc bỏ. Mỗi dòng phải bảo vệ được khi bị hỏi.
+
+  </details>
+
 - [ ] **Câu 3.** Repo có lộ khóa, IP thật, dữ liệu người khác không?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Kiểm tra lần cuối bằng gitleaks và đọc tay: repo không được lộ khóa, token, IP công cộng, dữ liệu người khác, hay flag của room.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

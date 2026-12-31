@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 19: Quản trị rủi ro, an ninh AI, thi thử · 1,5
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Khi làm sản phẩm có thu thập dữ liệu người dùng ở Việt Nam, phải tuân thủ Luật An ninh mạng và các quy định về bảo vệ dữ liệu cá nhân. Biết ranh giới pháp lý để thiết kế và vận hành đúng luật.
 
 ### Việc phải làm
 
@@ -37,7 +31,9 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần đọc:** đọc mục lục và phần tóm tắt trước, viết ra 3 câu hỏi bạn muốn trả lời, rồi chỉ đọc kỹ đoạn trả lời được chúng.
+1. Đọc phần [phap-luat.md](../../phap-luat.md) trong repo và các điều luật nó dẫn.
+2. Với app của bạn (thu số điện thoại, email người dùng), liệt kê: thu gì, lưu ở đâu, ai xem được, giữ bao lâu.
+3. Viết 5 câu: app phải chú ý gì để đúng luật (xin đồng ý, bảo vệ dữ liệu, xử lý khi có sự cố).
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

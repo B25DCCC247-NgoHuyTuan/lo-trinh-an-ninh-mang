@@ -21,9 +21,9 @@ Giai đoạn 5, nhánh B · Tuần 39: Dịch vụ mạng và Nmap chuyên sâu 
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Liệt kê sâu các dịch vụ SMB, SNMP, NFS, LDAP trên Metasploitable 2. Mỗi cổng ghi dịch vụ, phiên bản, và hướng thử tiếp theo.
 
 ### Việc phải làm
 

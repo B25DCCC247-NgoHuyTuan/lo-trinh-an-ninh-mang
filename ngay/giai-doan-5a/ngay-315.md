@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao không phân tích mã độc trên máy thật?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì mẫu là mã độc thật; chạy trên máy thật có thể lây, phá dữ liệu, hoặc gọi về máy chủ điều khiển. Phải dùng máy ảo cô lập, không nối Internet, có snapshot.
+
+  </details>
+
 - [ ] **Câu 2.** Mẫu bị đóng gói thì nhận ra bằng cách nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Mẫu bị đóng gói (packed): entropy cao, ít chuỗi đọc được, bảng import nhỏ bất thường, tên section lạ (ví dụ UPX). Công cụ như PEStudio hay capa chỉ ra dấu hiệu này.
+
+  </details>
+
 - [ ] **Câu 3.** IOC nào trong báo cáo của bạn dễ bị thay nhất?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  IOC dễ bị thay nhất là hash, IP và tên miền (kẻ tấn công đổi dễ). IOC bền hơn là hành vi/TTP. Nên trong báo cáo, IOC hạ tầng chỉ dùng ngắn hạn.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

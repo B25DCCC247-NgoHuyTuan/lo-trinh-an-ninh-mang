@@ -21,9 +21,9 @@ Giai đoạn 3 · Tuần 22: SQL injection · buổi thực hành, 2,5-3 giờ
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Cách sửa SQLi đúng là truy vấn tham số hóa (prepared statement) và tài khoản CSDL quyền tối thiểu, KHÔNG phải lọc dấu nháy. Về phát hiện: tìm dấu hiệu SQLi trong access log.
 
 ### Việc phải làm
 
@@ -32,9 +32,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
-3. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Quét code của app bằng Semgrep, tìm mọi chỗ nối chuỗi vào câu SQL.
+2. Sửa hết sang truy vấn tham số hóa. Chạy lại Semgrep tới khi sạch.
+3. Cho tài khoản CSDL của app quyền tối thiểu (không quyền quản trị, không đọc bảng hệ thống).
+4. Viết một biểu thức tìm dấu hiệu SQLi trong access log; thử với một request tấn công để chắc nó bắt được.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

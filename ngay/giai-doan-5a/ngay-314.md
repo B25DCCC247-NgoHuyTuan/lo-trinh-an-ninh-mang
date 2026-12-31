@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh A · Tuần 45: Phân tích mã độc cơ bản · buổ
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Báo cáo mã độc là đầu ra cho đội phòng thủ: hành vi, IOC, ánh xạ ATT&CK, luật YARA. Đồng đội phải dùng được ngay để chặn.
 
 ### Việc phải làm
 

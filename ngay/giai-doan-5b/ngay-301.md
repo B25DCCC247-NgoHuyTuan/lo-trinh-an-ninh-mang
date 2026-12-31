@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao không dùng Metasploit bừa trên hệ thống thật?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì Metasploit có thể làm dịch vụ sập hoặc để lại thay đổi; chạy bừa trên hệ thống thật gây gián đoạn và vượt phạm vi. Phải hiểu exploit làm gì và chỉ chạy khi được phép.
+
+  </details>
+
 - [ ] **Câu 2.** Bcrypt cost tăng 1 thì thời gian tăng bao nhiêu?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  bcrypt dùng "cost" theo lũy thừa 2: tăng cost thêm 1 thì thời gian băm TĂNG GẤP ĐÔI. Đó là lý do nó chống dò hiệu quả.
+
+  </details>
+
 - [ ] **Câu 3.** Payload staged và stageless?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Staged payload chia làm nhiều phần (một phần nhỏ nạp phần còn lại qua mạng), nhỏ gọn nhưng cần kết nối; stageless gói trọn trong một payload, lớn hơn nhưng không cần tải thêm.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

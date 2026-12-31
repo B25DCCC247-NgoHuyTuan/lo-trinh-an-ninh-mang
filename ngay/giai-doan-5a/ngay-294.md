@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Prefetch có trên Windows Server không?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Mặc định Prefetch TẮT trên Windows Server (chỉ bật trên Windows client). Nên trên server thường không có Prefetch để dựa vào.
+
+  </details>
+
 - [ ] **Câu 2.** Thời gian file bị sửa giả, phát hiện bằng cách nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Phát hiện giả mạo giờ: so bộ thời gian `$STANDARD_INFORMATION` với `$FILE_NAME` trong MFT; chúng lệch bất thường là dấu hiệu timestomping. Cũng đối chiếu với USN Journal và log khác.
+
+  </details>
+
 - [ ] **Câu 3.** Vì sao cần hash trước và sau?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Để chứng minh dữ liệu không bị thay đổi trong quá trình điều tra: hash lúc thu và hash sau đó phải giống nhau, giữ được giá trị của bằng chứng.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

@@ -21,9 +21,9 @@ Giai đoạn 5, nhánh B · Tuần 43: Mật khẩu, Metasploit, shell · buổi
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Chiếm dịch vụ trên Metasploitable 2 bằng tay (không dùng Metasploit) để hiểu thật, rồi viết writeup giải thích vì sao lỗi tồn tại.
 
 ### Việc phải làm
 

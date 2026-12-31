@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Bạn thích đi tìm cái hỏng hay dựng lại chuyện đã xảy ra?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu tự đánh giá: thích đi tìm cái hỏng thì nghiêng pentest (nhánh B); thích dựng lại chuyện đã xảy ra thì nghiêng SOC/điều tra (nhánh A). Không có đáp án đúng chung.
+
+  </details>
+
 - [ ] **Câu 2.** Tin tuyển dụng đòi gì mà bạn chưa có?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tự liệt kê: so kỹ năng trong tin tuyển dụng với những gì bạn làm được, đánh dấu phần còn thiếu để học bù.
+
+  </details>
+
 - [ ] **Câu 3.** Báo cáo nào của bạn đủ tốt để đưa nhà tuyển dụng xem?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Tự chọn: báo cáo nào (pentest giai đoạn 3, sự cố giai đoạn 4) đủ rõ và trung thực để đưa nhà tuyển dụng xem.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

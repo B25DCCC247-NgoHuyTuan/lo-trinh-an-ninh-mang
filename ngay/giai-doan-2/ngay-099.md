@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 15: Khai thác cơ bản trong lab · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Một cuộc xâm nhập thường theo các bước: trinh sát, quét, khai thác, leo quyền, duy trì, xóa dấu vết. Người phòng thủ học các bước này để biết mỗi bước để lại dấu vết gì và chặn được ở đâu.
 
 ### Việc phải làm
 
@@ -39,7 +33,7 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 1. Kẻ bảng 3 cột: bước tấn công, việc kẻ tấn công làm, dấu vết để lại.
 2. Với mỗi bước, tự hỏi: việc này chạm vào mạng, vào file, vào tài khoản hay vào tiến trình? Mỗi cái đó có log nào?
-3. Dùng lại những gì đã thấy: quét cổng (ngày 46), đăng nhập sai (ngày 23).
+3. Dùng lại những gì đã thấy ở giai đoạn 1: quét cổng (ngày 46), đăng nhập sai (ngày 23).
 4. Đánh dấu bước nào dễ phát hiện nhất và sớm nhất.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.

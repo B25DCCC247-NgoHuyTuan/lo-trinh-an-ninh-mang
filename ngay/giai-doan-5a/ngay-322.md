@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Săn tìm khác giám sát thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Săn tìm là CHỦ ĐỘNG đặt giả thuyết rồi đi tìm bằng chứng kẻ tấn công có thể đã lọt qua; giám sát là chờ cảnh báo tự kêu. Săn tìm tìm được thứ chưa có luật nào bắt.
+
+  </details>
+
 - [ ] **Câu 2.** Khi nào thông báo cho lãnh đạo, khi nào cho cơ quan chức năng?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Thông báo lãnh đạo khi sự cố ảnh hưởng nghiệp vụ, dữ liệu, hoặc cần quyết định (ngừng dịch vụ, chi tiền); thông báo cơ quan chức năng khi luật yêu cầu (lộ dữ liệu cá nhân) hoặc cần hỗ trợ điều tra. Theo quy định và playbook.
+
+  </details>
+
 - [ ] **Câu 3.** Khóa AWS bị lộ: 5 việc đầu tiên?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Khóa AWS lộ, 5 việc: (1) vô hiệu/khóa ngay access key đó; (2) tạo khóa mới cho dịch vụ hợp lệ; (3) xem CloudTrail khóa đã bị dùng làm gì; (4) kiểm tra tài nguyên lạ (máy ảo, user IAM mới); (5) thu hồi quyền thừa, bật cảnh báo, và tìm vì sao khóa lộ (thường là lọt lên Git).
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

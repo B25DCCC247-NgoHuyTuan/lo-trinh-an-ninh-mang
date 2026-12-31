@@ -21,15 +21,9 @@ Giai đoạn 3 · Tuần 24: CSRF, CORS, clickjacking và WebSocket · 1,5-2 gi�
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Clickjacking lừa nạn nhân bấm lên một trang ẩn trong iframe, chặn bằng `frame-ancestors`. Tin nhắn WebSocket cũng là đầu vào, phải kiểm tra như request thường.
 
 ### Việc phải làm
 

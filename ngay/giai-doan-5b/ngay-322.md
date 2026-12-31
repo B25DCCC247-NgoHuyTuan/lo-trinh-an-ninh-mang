@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Giám đốc cần đọc gì trong 1 phút?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Giám đốc cần đọc trong 1 phút: tóm tắt điều hành, gồm tình hình chung, rủi ro nghiêm trọng nhất, tác động kinh doanh, và cần làm gì. Không thuật ngữ kỹ thuật.
+
+  </details>
+
 - [ ] **Câu 2.** Kiểm tra lại (re-test) để làm gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Kiểm tra lại (re-test) để xác nhận các lỗi đã báo thật sự được sửa; khách hàng cần bằng chứng lỗ hổng đã đóng, không chỉ lời hứa.
+
+  </details>
+
 - [ ] **Câu 3.** Phát hiện nhưng không khai thác được thì viết thế nào?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Phát hiện nhưng chưa khai thác được: vẫn ghi lại, nêu rõ "nghi ngờ/chưa xác nhận", mô tả dấu hiệu, tác động nếu đúng, và đề nghị kiểm tra thêm. Không thổi phồng cũng không bỏ qua.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

@@ -21,9 +21,9 @@ Giai đoạn 4 · Tuần 33: Giám sát an ninh mạng · buổi thực hành, 2
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Suricata là IDS thật với bộ luật ET Open cộng luật của bạn. Luật tốt là kêu đúng lúc và im lặng khi bạn lướt web bình thường.
 
 ### Việc phải làm
 
@@ -31,7 +31,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
+1. Cài Suricata trên máy ảo, bật bộ luật ET Open.
+2. Thêm 2 luật của bạn (ví dụ bắt một chuỗi tấn công cụ thể).
+3. Tạo lưu lượng thử để 2 luật đó kêu.
+4. Lướt web bình thường một lúc, xác nhận 2 luật đó KHÔNG kêu nhầm.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Phân quyền ngang khác dọc thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Phân quyền ngang là truy cập dữ liệu của người dùng KHÁC cùng cấp (xem đơn hàng người khác). Phân quyền dọc là làm được việc của cấp cao hơn (người thường dùng chức năng admin).
+
+  </details>
+
 - [ ] **Câu 2.** Vì sao ẩn nút Admin là chưa đủ?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì ẩn nút chỉ giấu ở giao diện; kẻ tấn công vẫn gọi thẳng URL hoặc API đó. Bảo mật phải kiểm tra quyền ở server cho mỗi yêu cầu.
+
+  </details>
+
 - [ ] **Câu 3.** Hàm mở file an toàn cần kiểm tra gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Chuẩn hóa đường dẫn (giải mã, resolve `../`) rồi kiểm tra kết quả vẫn nằm TRONG thư mục gốc cho phép; không dựa vào việc lọc chuỗi "../".
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

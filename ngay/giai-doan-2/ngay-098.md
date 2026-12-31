@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Rủi ro = ? Cho ví dụ
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Rủi ro = khả năng xảy ra × tác động, tức một nguy cơ khai thác được một lỗ hổng và gây hại. Ví dụ: máy chủ chưa vá (lỗ hổng) + có mã khai thác công khai (nguy cơ) thì rủi ro bị chiếm quyền là cao, tác động là mất dữ liệu.
+
+  </details>
+
 - [ ] **Câu 2.** Vì sao cần quét có đăng nhập?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì quét có đăng nhập nhìn được từ bên trong: phiên bản phần mềm, bản vá đã cài, cấu hình. Nhờ đó phát hiện lỗ hổng mà quét ngoài không thấy và giảm báo nhầm.
+
+  </details>
+
 - [ ] **Câu 3.** Worm khác virus thế nào?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Worm tự lây lan qua mạng, không cần người dùng làm gì. Virus phải bám vào một file hay chương trình và cần có người chạy nó mới lây.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

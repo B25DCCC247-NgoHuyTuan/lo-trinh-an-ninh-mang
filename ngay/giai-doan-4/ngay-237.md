@@ -21,9 +21,9 @@ Giai đoạn 4 · Tuần 34: Giám sát web và Linux · buổi thực hành, 2,
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Cách học tốt nhất: tự tấn công một web app có lỗ hổng, sau đó chỉ dùng log để dựng lại sự việc. Bạn sẽ thấy rõ log nào đủ, log nào thiếu.
 
 ### Việc phải làm
 
@@ -31,8 +31,9 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
+1. Trong lab, tấn công một web app có lỗ hổng (ví dụ SQLi, upload web shell).
+2. Sau đó CHỈ dùng log (web, hệ thống) để dựng lại bạn đã làm gì.
+3. So báo cáo với những gì bạn thật sự đã làm; ghi rõ chỗ nào log không thấy được.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** RTO khác RPO thế nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  RTO là thời gian chấp nhận được để khôi phục dịch vụ sau sự cố; RPO là lượng dữ liệu chấp nhận mất, tính theo thời gian (bản sao lưu gần nhất cách bao lâu). RTO nói "dịch vụ trở lại khi nào", RPO nói "mất dữ liệu tới đâu".
+
+  </details>
+
 - [ ] **Câu 2.** Trong SY0-801, domain nào nặng nhất?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Trong SY0-801, domain nặng nhất là Security Operations (Domain 4), chiếm 27%.
+
+  </details>
+
 - [ ] **Câu 3.** Bạn có dán dữ liệu công ty vào chatbot công cộng không? Vì sao?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu tự trả lời. Nguyên tắc an toàn: không dán dữ liệu thật của công ty (mã nguồn, log, thông tin khách hàng) vào chatbot công cộng, vì dữ liệu có thể bị lưu lại và lộ. Dùng công cụ nội bộ hoặc dữ liệu đã ẩn danh.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

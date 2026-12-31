@@ -21,9 +21,9 @@ Giai đoạn 3 · Tuần 23: Cross-site scripting (XSS) · buổi thực hành, 
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Juice Shop lần 2: lần này tự tìm lỗi, không theo hướng dẫn. Ghi mỗi lỗi theo mẫu báo cáo: bước tái hiện, tác động, cách sửa.
 
 ### Việc phải làm
 
@@ -31,8 +31,9 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Chạy Juice Shop trong máy ảo (Docker trong mạng Host-only).
+2. Tự tìm ít nhất 3 lỗi XSS hoặc injection, không xem hướng dẫn giải.
+3. Mỗi lỗi viết theo [mau/bao-cao-pentest.md](../../mau/bao-cao-pentest.md): bước tái hiện, tác động, cách sửa.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

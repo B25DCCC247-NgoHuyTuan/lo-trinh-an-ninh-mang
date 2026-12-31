@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Bạn kẹt lâu nhất ở pha nào?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu tự đánh giá: ghi ra pha bạn kẹt lâu nhất (trinh sát, khai thác, leo quyền...) để biết luyện thêm phần nào.
+
+  </details>
+
 - [ ] **Câu 2.** Khi kẹt 2 giờ thì làm gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Kẹt 2 giờ: lùi lại xem đã bỏ sót thông tin nào (quét lại, đọc kỹ ghi chú), thử hướng khác, nghỉ ngắn rồi mới xem gợi ý. Đừng cắm đầu một hướng.
+
+  </details>
+
 - [ ] **Câu 3.** Kể dự án của bạn trong 60 giây
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Câu luyện nói: 60 giây kể dự án pentest, gồm mục tiêu, bạn tìm ra gì, tác động, và bạn đã viết báo cáo thế nào.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

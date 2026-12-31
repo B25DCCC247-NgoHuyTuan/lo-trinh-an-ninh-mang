@@ -20,15 +20,9 @@ Giai đoạn 4 · Tuần 35: Giám sát Windows và mã độc · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Xâm nhập ban đầu trên Windows thường qua RDP dò mật khẩu hoặc phishing mở file. Nhận ra được chuỗi nhiều lần đăng nhập thất bại rồi một lần thành công từ cùng một IP.
 
 ### Việc phải làm
 

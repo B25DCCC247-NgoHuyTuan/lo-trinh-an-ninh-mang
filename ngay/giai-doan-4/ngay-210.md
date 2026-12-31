@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** TTP là gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  TTP là Tactics, Techniques, Procedures: mục tiêu của kẻ tấn công, cách chung để đạt, và cách làm cụ thể. Đây là tầng khó thay đổi nhất của kẻ tấn công.
+
+  </details>
+
 - [ ] **Câu 2.** Chiến thuật khác kỹ thuật thế nào trong ATT&CK?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Chiến thuật (tactic) là "muốn đạt gì" (ví dụ leo quyền); kỹ thuật (technique) là "làm bằng cách nào" (ví dụ lạm dụng SUID). Một chiến thuật có nhiều kỹ thuật.
+
+  </details>
+
 - [ ] **Câu 3.** Khung nào hợp để giải thích cho lãnh đạo?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Cyber Kill Chain (7 pha) đơn giản, dễ kể cho lãnh đạo thấy tấn công đã tới pha nào. ATT&CK chi tiết hơn, hợp cho phần kỹ thuật.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

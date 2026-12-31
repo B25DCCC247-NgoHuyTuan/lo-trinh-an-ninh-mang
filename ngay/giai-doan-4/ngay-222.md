@@ -21,15 +21,9 @@ Giai đoạn 4 · Tuần 32: Phân tích lưu lượng mạng · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Tự làm một bài pcap thật không xem gợi ý, rồi so với lời giải để biết mình sót gì. Đây là cách tiến bộ nhanh nhất ở phần phân tích mạng.
 
 ### Việc phải làm
 
@@ -37,8 +31,9 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Tải một bài cũ từ malware-traffic-analysis.net, làm trong máy ảo cô lập (pcap có thể chứa mẫu độc).
+2. Trả lời theo thứ tự: máy nào nhiễm, lúc nào, từ đâu, nối đi đâu.
+3. Viết xong rồi mới mở lời giải; ghi lại những gì bạn bỏ sót và vì sao.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

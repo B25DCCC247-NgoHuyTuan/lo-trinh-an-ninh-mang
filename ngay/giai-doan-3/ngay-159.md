@@ -20,15 +20,9 @@ Giai đoạn 3 · Tuần 23: Cross-site scripting (XSS) · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Phòng thủ XSS: encode đầu ra theo ngữ cảnh là chính; thêm sanitize cho HTML người dùng nhập; CSP làm lớp lưới an toàn; HttpOnly để cookie phiên không bị đọc bằng script.
 
 ### Việc phải làm
 
@@ -36,7 +30,9 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
+1. Thêm Content-Security-Policy vào app, bắt đầu ở chế độ `Content-Security-Policy-Report-Only` để không làm vỡ trang.
+2. Xem báo cáo vi phạm, chỉnh policy cho hợp, rồi mới chuyển sang chế độ chặn thật.
+3. Thử chèn một script test, xác nhận bị CSP chặn mà trang vẫn chạy bình thường.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

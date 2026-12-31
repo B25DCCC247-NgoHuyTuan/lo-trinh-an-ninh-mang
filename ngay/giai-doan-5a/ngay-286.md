@@ -20,9 +20,9 @@ Giai đoạn 5, nhánh A · Tuần 41: Truy vấn nâng cao với dữ liệu l�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Gom 20 truy vấn hay nhất thành một sổ tay, mỗi truy vấn kèm mục đích và ví dụ. Đây là tài sản dùng cả đời đi làm.
 
 ### Việc phải làm
 

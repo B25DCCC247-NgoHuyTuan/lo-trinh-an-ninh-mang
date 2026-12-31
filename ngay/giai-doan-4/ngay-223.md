@@ -20,9 +20,9 @@ Giai đoạn 4 · Tuần 32: Phân tích lưu lượng mạng · buổi thực h
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Báo cáo sự cố mạng là viết lại dòng thời gian: máy nào nhiễm, lúc nào, từ đâu, và dấu hiệu để chặn. IOC phải đầy đủ.
 
 ### Việc phải làm
 
@@ -30,7 +30,9 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Làm thêm một bài trên malware-traffic-analysis.net.
+2. Viết báo cáo có dòng thời gian, máy nhiễm, nguồn lây, và danh sách IOC.
+3. Nêu rõ dấu hiệu để chặn (IP, tên miền, hash, mẫu lưu lượng).
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

@@ -20,9 +20,9 @@ Giai đoạn 6 · Tuần 48: Portfolio và CV · buổi thực hành, 2,5-3 gi�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Nhờ người khác đọc giúp để thấy điểm mù của mình. Gửi CV và portfolio cho 2 người, hỏi câu cụ thể, rồi sửa theo góp ý.
 
 ### Việc phải làm
 

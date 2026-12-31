@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao đi dạo bằng tay trước khi quét?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Đi dạo bằng tay để hiểu app làm gì, có chức năng nào, luồng ra sao; công cụ quét không "hiểu" nghiệp vụ. Hiểu trước thì quét mới trúng.
+
+  </details>
+
 - [ ] **Câu 2.** robots.txt có phải lỗ hổng không?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  robots.txt không phải lỗ hổng, nhưng nó liệt kê các đường dẫn mà chủ muốn giấu khỏi công cụ tìm kiếm, nên gợi ý nơi đáng xem.
+
+  </details>
+
 - [ ] **Câu 3.** Endpoint ẩn hay lộ ở đâu nhất?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Endpoint ẩn hay lộ nhất trong file JavaScript của frontend (nó phải biết gọi API nào), trong tài liệu API, và trong tham số của các request.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

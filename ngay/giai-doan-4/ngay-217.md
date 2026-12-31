@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** SPF và DKIM kiểm tra gì khác nhau?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  SPF kiểm tra máy chủ gửi có nằm trong danh sách được phép của tên miền không; DKIM kiểm tra chữ ký số chứng minh nội dung không bị sửa và đúng tên miền ký. Hai thứ khác nhau: nguồn gửi, và tính toàn vẹn.
+
+  </details>
+
 - [ ] **Câu 2.** DMARC `p=none` nghĩa là gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  `p=none` nghĩa là DMARC chỉ GIÁM SÁT, không yêu cầu từ chối hay cách ly email giả, chỉ gửi báo cáo. Chưa bảo vệ thật sự.
+
+  </details>
+
 - [ ] **Câu 3.** Người dùng đã bấm link và nhập mật khẩu, 5 việc đầu tiên là gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  5 việc: (1) đổi mật khẩu tài khoản đó ngay và hủy phiên đang mở; (2) bật/kiểm tra MFA; (3) xem tài khoản đã bị dùng làm gì (gửi mail, tạo quy tắc chuyển tiếp); (4) cảnh báo người liên quan, chặn tên miền/URL lừa đảo; (5) tìm ai khác cũng nhận email đó.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

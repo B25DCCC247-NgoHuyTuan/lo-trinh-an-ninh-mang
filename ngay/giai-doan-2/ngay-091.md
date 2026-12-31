@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Zero trust nghĩa là gì trong một câu?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Zero trust: không tin mặc định bất kỳ người dùng hay thiết bị nào, kể cả đã ở trong mạng nội bộ; mọi truy cập đều phải xác minh lại danh tính và quyền ("never trust, always verify").
+
+  </details>
+
 - [ ] **Câu 2.** Camera an ninh là kiểm soát phòng ngừa hay phát hiện?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Camera chủ yếu là kiểm soát phát hiện (ghi lại việc đã xảy ra để điều tra). Tấm biển báo "khu vực có camera" mới mang tính răn đe, tức phòng ngừa.
+
+  </details>
+
 - [ ] **Câu 3.** STRIDE viết tắt những gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  STRIDE: Spoofing (giả danh), Tampering (sửa trộm), Repudiation (chối bỏ), Information disclosure (lộ thông tin), Denial of service (từ chối dịch vụ), Elevation of privilege (leo quyền).
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

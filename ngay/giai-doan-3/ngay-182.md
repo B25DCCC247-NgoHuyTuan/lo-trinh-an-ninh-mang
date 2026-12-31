@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Vì sao công cụ quét khó tìm lỗi logic?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì lỗi logic không phải lỗi cú pháp; nó đúng kỹ thuật nhưng sai ý đồ nghiệp vụ. Công cụ không hiểu "quy trình này đáng lẽ phải diễn ra thế nào".
+
+  </details>
+
 - [ ] **Câu 2.** JWT có bị sửa nội dung được không? Khi nào server phát hiện?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Nội dung JWT sửa được (phần payload chỉ là Base64), nhưng khi đó chữ ký không khớp. Server phát hiện NẾU nó thật sự kiểm tra chữ ký bằng khóa đúng và cố định thuật toán.
+
+  </details>
+
 - [ ] **Câu 3.** Mass assignment là gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Mass assignment: server nhận bừa mọi trường client gửi rồi gán vào đối tượng, nên kẻ tấn công thêm trường như `role=admin`, `isVerified=true` để tự nâng quyền.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

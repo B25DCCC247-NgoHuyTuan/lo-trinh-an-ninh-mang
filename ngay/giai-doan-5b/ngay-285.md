@@ -20,15 +20,9 @@ Giai đoạn 5, nhánh B · Tuần 41: Lỗ hổng web dưới góc nhìn pentes
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Chuỗi lỗ hổng là ghép nhiều lỗi nhỏ thành tác động lớn. Đọc báo cáo công khai trên HackerOne để thấy cách người ta ghép.
 
 ### Việc phải làm
 

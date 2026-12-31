@@ -21,15 +21,9 @@ Giai đoạn 3 · Tuần 27: Chủ đề nâng cao và báo cáo web đầu tiê
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Với MongoDB, các toán tử như `$ne`, `$regex` lọt vào dữ liệu người dùng có thể qua mặt đăng nhập. SSTI là khi dữ liệu lọt vào template engine rồi được thực thi như mã template.
 
 ### Việc phải làm
 

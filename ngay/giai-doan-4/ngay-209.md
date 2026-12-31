@@ -21,9 +21,9 @@ Giai đoạn 4 · Tuần 30: Khung phân tích tấn công · buổi thực hàn
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+ATT&CK Navigator cho bạn tô các kỹ thuật một nhóm APT dùng, rồi đánh dấu cái nào lab của bạn phát hiện được, để thấy rõ khoảng trống.
 
 ### Việc phải làm
 
@@ -31,9 +31,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần làm trong lab:** tạo snapshot trước. Làm từng bước nhỏ, sau mỗi bước chạy một lệnh kiểm tra. Chép lại lệnh và kết quả ngay lúc làm, vì cuối buổi sẽ quên.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
-3. **Phần đọc:** đọc mục lục và phần tóm tắt trước, viết ra 3 câu hỏi bạn muốn trả lời, rồi chỉ đọc kỹ đoạn trả lời được chúng.
+1. Đọc một báo cáo APT công khai (ví dụ của CISA hay hãng bảo mật).
+2. Mở ATT&CK Navigator, tô các kỹ thuật nhóm đó dùng.
+3. Đánh dấu kỹ thuật nào lab của bạn phát hiện được, cái nào không.
+4. Viết một trang nhận xét về khoảng trống và việc cần làm để lấp.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

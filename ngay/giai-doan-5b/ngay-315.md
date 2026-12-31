@@ -29,10 +29,29 @@ Không học bài mới. Bạn kiểm tra xem tuần này nhớ được bao nhi
 3. Mở lại trang của ngày có kiến thức đó, đọc 5 phút, đóng lại, trả lời lại.
 
 - [ ] **Câu 1.** Kerberoasting cần quyền gì?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Kerberoasting chỉ cần một tài khoản domain hợp lệ bất kỳ: nó xin vé dịch vụ (TGS) cho một tài khoản service rồi đem vé về bẻ offline. Không cần quyền quản trị.
+
+  </details>
+
 - [ ] **Câu 2.** Vì sao dùng chung mật khẩu Administrator cục bộ là nguy hiểm?
+
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Vì nếu mọi máy dùng chung một mật khẩu Administrator cục bộ, chiếm được một máy là lấy được hash đó rồi dùng lại (pass-the-hash) để vào mọi máy khác. LAPS sinh mật khẩu khác nhau cho từng máy để chặn điều này.
+
+  </details>
+
 - [ ] **Câu 3.** Event ID 4769 dùng để phát hiện gì?
 
-Không chắc câu nào thì tra lại trang của ngày tương ứng trước, rồi mới hỏi AI để so.
+  <details><summary>Xem đáp án sau khi đã tự trả lời</summary>
+
+  Event ID 4769 (yêu cầu vé dịch vụ Kerberos) dùng để phát hiện Kerberoasting; nhiều yêu cầu 4769 với kiểu mã hóa yếu (RC4) là dấu hiệu.
+
+  </details>
+
 
 **Học bù:** còn ngày chưa đạt thì chọn đúng một ngày quan trọng nhất làm lại hôm nay. Từ hai ngày trở lên thì tuần sau học bù trước, chưa sang bài mới.
 

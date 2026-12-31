@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 13: Nguyên lý bảo mật · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Chứng chỉ số gắn một khóa công khai với một danh tính, được một CA (nhà cung cấp chứng thực) ký để người khác tin. Quy trình quản lý thay đổi bảo đảm mọi sửa đổi hệ thống đều có xét duyệt và để lại dấu vết.
 
 ### Việc phải làm
 
@@ -37,11 +31,11 @@ Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguye
 
 ### Làm từng bước
 
-1. Trong máy ảo, tạo khóa và chứng chỉ cho CA nội bộ bằng `openssl req -x509`, hạn 1 năm.
-2. Tạo khóa cho nginx và một yêu cầu ký (CSR), dùng CA để ký. Nhớ điền tên miền lab vào phần SAN, thiếu là trình duyệt báo lỗi.
-3. Cấu hình nginx dùng chứng chỉ mới, chạy `sudo nginx -t` rồi khởi động lại.
-4. Thêm chứng chỉ CA (không phải khóa riêng) vào trình duyệt trong máy ảo, mở trang và xem chuỗi chứng chỉ.
-5. Khóa riêng của CA không đưa lên repo. Xong bài thì gỡ CA khỏi trình duyệt.
+1. Trong máy ảo, tạo khóa và chứng chỉ cho một CA nội bộ bằng `openssl req -x509`, hạn 1 năm. Giữ khóa riêng của CA cẩn thận.
+2. Tạo khóa cho nginx và một yêu cầu ký (CSR). Điền tên miền lab vào phần SAN, vì thiếu SAN là trình duyệt báo lỗi.
+3. Dùng CA vừa tạo để ký CSR, ra chứng chỉ cho nginx. Cấu hình nginx dùng nó, chạy `sudo nginx -t` rồi khởi động lại.
+4. Thêm chứng chỉ CA (không phải khóa riêng) vào trình duyệt trong máy ảo, mở trang và xem chuỗi chứng chỉ hiện ra.
+5. Khóa riêng của CA không bao giờ đưa lên repo. Xong bài thì gỡ CA khỏi trình duyệt.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

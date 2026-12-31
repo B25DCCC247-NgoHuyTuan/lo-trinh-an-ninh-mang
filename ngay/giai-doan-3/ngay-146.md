@@ -20,9 +20,9 @@ Giai đoạn 3 · Tuần 21: Xác thực và phiên đăng nhập · buổi th�
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Gộp các bài học của tuần vào app của bạn: giới hạn thử, xoay phiên sau đăng nhập, quên mật khẩu bằng token dùng một lần. Rồi tự tấn công lại app theo đúng các lab vừa làm.
 
 ### Việc phải làm
 
@@ -30,7 +30,10 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
+1. Thêm vào app: giới hạn số lần đăng nhập sai, xoay session ID ngay sau khi đăng nhập thành công.
+2. Làm chức năng quên mật khẩu bằng token ngẫu nhiên, dùng một lần, hết hạn sau ít phút.
+3. Tự tấn công lại theo 5 lab đã làm trong tuần (lộ tài khoản, dò mật khẩu, bỏ qua 2FA, poisoning...).
+4. Đạt khi các cách tấn công đó đều không thành công trên app của bạn.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

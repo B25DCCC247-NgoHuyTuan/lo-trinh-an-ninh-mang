@@ -20,9 +20,9 @@ Giai đoạn 3 · Tuần 24: CSRF, CORS, clickjacking và WebSocket · buổi th
 
 ## 3. Hướng dẫn học
 
-### Chuẩn bị (15 phút)
+### Ý chính cần hiểu
 
-Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần, viết ra những lệnh và khái niệm bạn nghĩ sẽ cần, rồi bắt tay vào.
+Bộ header bảo mật gộp các lớp phòng thủ phía trình duyệt: CSP, HSTS, X-Content-Type-Options, frame-ancestors, Referrer-Policy. Mỗi header chặn một kiểu tấn công; viết test kiểm tra chúng có mặt.
 
 ### Việc phải làm
 
@@ -30,8 +30,9 @@ Hôm nay chủ yếu là làm. Lướt lại nhật ký các ngày trong tuần,
 
 ### Làm từng bước
 
-1. **Phần viết code:** viết cách làm bằng lời trước, rồi mới code. Chạy thử sau mỗi 10-15 dòng. Thử cả đầu vào sai và đầu vào rỗng.
-2. **Phần viết:** lập dàn ý 5 gạch đầu dòng trong 5 phút, viết nhanh bản nháp, rồi cắt bớt. Ghi nguồn cho mọi số liệu và nhận định lấy từ nơi khác.
+1. Thêm lần lượt vào app: CSP, HSTS, X-Content-Type-Options, frame-ancestors (hoặc X-Frame-Options), Referrer-Policy.
+2. Mỗi header viết một câu: nó chặn kiểu tấn công gì, tắt đi thì sao.
+3. Viết test tự động kiểm tra mỗi header có mặt trong response.
 
 **Khi bị kẹt:** quá 45 phút thì xem gợi ý, quá 90 phút thì xem lời giải, rồi hôm sau tự làm lại từ đầu.
 

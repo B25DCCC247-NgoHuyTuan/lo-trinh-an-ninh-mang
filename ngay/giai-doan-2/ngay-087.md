@@ -21,15 +21,9 @@ Giai đoạn 2 · Tuần 13: Nguyên lý bảo mật · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Kẻ tấn công khác nhau ở động cơ và nguồn lực: tội phạm vì tiền, nhóm nhà nước vì tình báo và phá hoại, nội gián vì bất mãn hoặc lợi ích, script kiddie dùng công cụ sẵn. Biết động cơ giúp đoán mục tiêu và cách phòng.
 
 ### Việc phải làm
 

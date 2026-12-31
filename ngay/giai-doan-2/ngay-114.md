@@ -20,15 +20,9 @@ Giai đoạn 2 · Tuần 17: Phòng thủ căn bản · 1,5-2 giờ
 
 ## 3. Hướng dẫn học
 
-### Học lý thuyết (30-40 phút)
+### Ý chính cần hiểu
 
-Với từng ý ở mục 1, tìm hiểu cho tới khi tự viết được 3 câu, không chép:
-
-1. Nó là gì?
-2. Nó dùng để làm gì, nằm ở đâu trong một hệ thống thật?
-3. Nó hỏng hoặc bị lợi dụng thì sao, phòng thế nào?
-
-Nguồn đọc theo từng chủ đề nằm ở [tai-nguyen.md](../../tai-nguyen.md). Bài của hôm nay cũng có phần lý thuyết đi kèm.
+Log là bản ghi việc đã xảy ra. Mỗi hệ thống có log riêng (Windows Event, log web, log hệ thống). Đọc được một dòng log và rút ra ai, khi nào, từ đâu là kỹ năng nền của phòng thủ.
 
 ### Việc phải làm
 
